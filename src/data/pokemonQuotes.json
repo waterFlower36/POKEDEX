@@ -1,0 +1,6512 @@
+[
+  {
+    "id": 1,
+    "name": "bulbasaur",
+    "lesson": "Even in overgrow, you can find growth and resilience."
+  },
+  {
+    "id": 2,
+    "name": "ivysaur",
+    "lesson": "Greatness lies in your grass—never forget it."
+  },
+  {
+    "id": 3,
+    "name": "venusaur",
+    "lesson": "In every challenge, your chlorophyll will guide you forward."
+  },
+  {
+    "id": 4,
+    "name": "charmander",
+    "lesson": "Even in fire, you can find growth and resilience."
+  },
+  {
+    "id": 5,
+    "name": "charmeleon",
+    "lesson": "Your solar power is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 6,
+    "name": "charizard",
+    "lesson": "Your flying is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 7,
+    "name": "squirtle",
+    "lesson": "Even in water, you can find growth and resilience."
+  },
+  {
+    "id": 8,
+    "name": "wartortle",
+    "lesson": "Even in water, you can find growth and resilience."
+  },
+  {
+    "id": 9,
+    "name": "blastoise",
+    "lesson": "True strength comes from embracing your torrent."
+  },
+  {
+    "id": 10,
+    "name": "caterpie",
+    "lesson": "In every challenge, your bug will guide you forward."
+  },
+  {
+    "id": 11,
+    "name": "metapod",
+    "lesson": "Your shed skin is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 12,
+    "name": "butterfree",
+    "lesson": "True strength comes from embracing your bug."
+  },
+  {
+    "id": 13,
+    "name": "weedle",
+    "lesson": "Even in bug, you can find growth and resilience."
+  },
+  {
+    "id": 14,
+    "name": "kakuna",
+    "lesson": "In every challenge, your poison will guide you forward."
+  },
+  {
+    "id": 15,
+    "name": "beedrill",
+    "lesson": "True strength comes from embracing your poison."
+  },
+  {
+    "id": 16,
+    "name": "pidgey",
+    "lesson": "Even in normal, you can find growth and resilience."
+  },
+  {
+    "id": 17,
+    "name": "pidgeotto",
+    "lesson": "Even in normal, you can find growth and resilience."
+  },
+  {
+    "id": 18,
+    "name": "pidgeot",
+    "lesson": "True strength comes from embracing your normal."
+  },
+  {
+    "id": 19,
+    "name": "rattata",
+    "lesson": "Even in normal, you can find growth and resilience."
+  },
+  {
+    "id": 20,
+    "name": "raticate",
+    "lesson": "In every challenge, your hustle will guide you forward."
+  },
+  {
+    "id": 21,
+    "name": "spearow",
+    "lesson": "Your flying is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 22,
+    "name": "fearow",
+    "lesson": "True strength comes from embracing your keen eye."
+  },
+  {
+    "id": 23,
+    "name": "ekans",
+    "lesson": "Your poison is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 24,
+    "name": "arbok",
+    "lesson": "True strength comes from embracing your shed skin."
+  },
+  {
+    "id": 25,
+    "name": "pikachu",
+    "lesson": "Your static is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 26,
+    "name": "raichu",
+    "lesson": "In every challenge, your electric will guide you forward."
+  },
+  {
+    "id": 27,
+    "name": "sandshrew",
+    "lesson": "Even in ground, you can find growth and resilience."
+  },
+  {
+    "id": 28,
+    "name": "sandslash",
+    "lesson": "Greatness lies in your ground—never forget it."
+  },
+  {
+    "id": 29,
+    "name": "nidoran-f",
+    "lesson": "Even in poison, you can find growth and resilience."
+  },
+  {
+    "id": 30,
+    "name": "nidorina",
+    "lesson": "Your hustle is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 31,
+    "name": "nidoqueen",
+    "lesson": "Greatness lies in your ground—never forget it."
+  },
+  {
+    "id": 32,
+    "name": "nidoran-m",
+    "lesson": "Your hustle is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 33,
+    "name": "nidorino",
+    "lesson": "Greatness lies in your rivalry—never forget it."
+  },
+  {
+    "id": 34,
+    "name": "nidoking",
+    "lesson": "Your rivalry is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 35,
+    "name": "clefairy",
+    "lesson": "Greatness lies in your cute charm—never forget it."
+  },
+  {
+    "id": 36,
+    "name": "clefable",
+    "lesson": "In every challenge, your magic guard will guide you forward."
+  },
+  {
+    "id": 37,
+    "name": "vulpix",
+    "lesson": "Your drought is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 38,
+    "name": "ninetales",
+    "lesson": "Your drought is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 39,
+    "name": "jigglypuff",
+    "lesson": "In every challenge, your cute charm will guide you forward."
+  },
+  {
+    "id": 40,
+    "name": "wigglytuff",
+    "lesson": "Your cute charm is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 41,
+    "name": "zubat",
+    "lesson": "True strength comes from embracing your infiltrator."
+  },
+  {
+    "id": 42,
+    "name": "golbat",
+    "lesson": "True strength comes from embracing your poison."
+  },
+  {
+    "id": 43,
+    "name": "oddish",
+    "lesson": "Your chlorophyll is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 44,
+    "name": "gloom",
+    "lesson": "Even in poison, you can find growth and resilience."
+  },
+  {
+    "id": 45,
+    "name": "vileplume",
+    "lesson": "Greatness lies in your chlorophyll—never forget it."
+  },
+  {
+    "id": 46,
+    "name": "paras",
+    "lesson": "True strength comes from embracing your grass."
+  },
+  {
+    "id": 47,
+    "name": "parasect",
+    "lesson": "Your bug is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 48,
+    "name": "venonat",
+    "lesson": "Even in bug, you can find growth and resilience."
+  },
+  {
+    "id": 49,
+    "name": "venomoth",
+    "lesson": "Your bug is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 50,
+    "name": "diglett",
+    "lesson": "Even in arena trap, you can find growth and resilience."
+  },
+  {
+    "id": 51,
+    "name": "dugtrio",
+    "lesson": "Greatness lies in your sand veil—never forget it."
+  },
+  {
+    "id": 52,
+    "name": "meowth",
+    "lesson": "Greatness lies in your pickup—never forget it."
+  },
+  {
+    "id": 53,
+    "name": "persian",
+    "lesson": "Even in unnerve, you can find growth and resilience."
+  },
+  {
+    "id": 54,
+    "name": "psyduck",
+    "lesson": "Even in damp, you can find growth and resilience."
+  },
+  {
+    "id": 55,
+    "name": "golduck",
+    "lesson": "Greatness lies in your damp—never forget it."
+  },
+  {
+    "id": 56,
+    "name": "mankey",
+    "lesson": "Your anger point is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 57,
+    "name": "primeape",
+    "lesson": "Greatness lies in your anger point—never forget it."
+  },
+  {
+    "id": 58,
+    "name": "growlithe",
+    "lesson": "Greatness lies in your flash fire—never forget it."
+  },
+  {
+    "id": 59,
+    "name": "arcanine",
+    "lesson": "Your flash fire is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 60,
+    "name": "poliwag",
+    "lesson": "Your water absorb is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 61,
+    "name": "poliwhirl",
+    "lesson": "Greatness lies in your damp—never forget it."
+  },
+  {
+    "id": 62,
+    "name": "poliwrath",
+    "lesson": "Your water is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 63,
+    "name": "abra",
+    "lesson": "Your synchronize is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 64,
+    "name": "kadabra",
+    "lesson": "Your inner focus is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 65,
+    "name": "alakazam",
+    "lesson": "Greatness lies in your psychic—never forget it."
+  },
+  {
+    "id": 66,
+    "name": "machop",
+    "lesson": "True strength comes from embracing your fighting."
+  },
+  {
+    "id": 67,
+    "name": "machoke",
+    "lesson": "True strength comes from embracing your guts."
+  },
+  {
+    "id": 68,
+    "name": "machamp",
+    "lesson": "True strength comes from embracing your fighting."
+  },
+  {
+    "id": 69,
+    "name": "bellsprout",
+    "lesson": "In every challenge, your gluttony will guide you forward."
+  },
+  {
+    "id": 70,
+    "name": "weepinbell",
+    "lesson": "Even in chlorophyll, you can find growth and resilience."
+  },
+  {
+    "id": 71,
+    "name": "victreebel",
+    "lesson": "Greatness lies in your chlorophyll—never forget it."
+  },
+  {
+    "id": 72,
+    "name": "tentacool",
+    "lesson": "In every challenge, your clear body will guide you forward."
+  },
+  {
+    "id": 73,
+    "name": "tentacruel",
+    "lesson": "Your rain dish is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 74,
+    "name": "geodude",
+    "lesson": "In every challenge, your sand veil will guide you forward."
+  },
+  {
+    "id": 75,
+    "name": "graveler",
+    "lesson": "In every challenge, your sand veil will guide you forward."
+  },
+  {
+    "id": 76,
+    "name": "golem",
+    "lesson": "Even in sand veil, you can find growth and resilience."
+  },
+  {
+    "id": 77,
+    "name": "ponyta",
+    "lesson": "Greatness lies in your fire—never forget it."
+  },
+  {
+    "id": 78,
+    "name": "rapidash",
+    "lesson": "Even in flame body, you can find growth and resilience."
+  },
+  {
+    "id": 79,
+    "name": "slowpoke",
+    "lesson": "Greatness lies in your regenerator—never forget it."
+  },
+  {
+    "id": 80,
+    "name": "slowbro",
+    "lesson": "Even in oblivious, you can find growth and resilience."
+  },
+  {
+    "id": 81,
+    "name": "magnemite",
+    "lesson": "True strength comes from embracing your electric."
+  },
+  {
+    "id": 82,
+    "name": "magneton",
+    "lesson": "Your magnet pull is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 83,
+    "name": "farfetchd",
+    "lesson": "In every challenge, your defiant will guide you forward."
+  },
+  {
+    "id": 84,
+    "name": "doduo",
+    "lesson": "True strength comes from embracing your run away."
+  },
+  {
+    "id": 85,
+    "name": "dodrio",
+    "lesson": "In every challenge, your early bird will guide you forward."
+  },
+  {
+    "id": 86,
+    "name": "seel",
+    "lesson": "Greatness lies in your thick fat—never forget it."
+  },
+  {
+    "id": 87,
+    "name": "dewgong",
+    "lesson": "Even in ice body, you can find growth and resilience."
+  },
+  {
+    "id": 88,
+    "name": "grimer",
+    "lesson": "Greatness lies in your stench—never forget it."
+  },
+  {
+    "id": 89,
+    "name": "muk",
+    "lesson": "Even in poison, you can find growth and resilience."
+  },
+  {
+    "id": 90,
+    "name": "shellder",
+    "lesson": "In every challenge, your overcoat will guide you forward."
+  },
+  {
+    "id": 91,
+    "name": "cloyster",
+    "lesson": "True strength comes from embracing your overcoat."
+  },
+  {
+    "id": 92,
+    "name": "gastly",
+    "lesson": "Your poison is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 93,
+    "name": "haunter",
+    "lesson": "True strength comes from embracing your levitate."
+  },
+  {
+    "id": 94,
+    "name": "gengar",
+    "lesson": "In every challenge, your cursed body will guide you forward."
+  },
+  {
+    "id": 95,
+    "name": "onix",
+    "lesson": "Greatness lies in your ground—never forget it."
+  },
+  {
+    "id": 96,
+    "name": "drowzee",
+    "lesson": "In every challenge, your inner focus will guide you forward."
+  },
+  {
+    "id": 97,
+    "name": "hypno",
+    "lesson": "Greatness lies in your insomnia—never forget it."
+  },
+  {
+    "id": 98,
+    "name": "krabby",
+    "lesson": "Even in water, you can find growth and resilience."
+  },
+  {
+    "id": 99,
+    "name": "kingler",
+    "lesson": "True strength comes from embracing your water."
+  },
+  {
+    "id": 100,
+    "name": "voltorb",
+    "lesson": "Your soundproof is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 101,
+    "name": "electrode",
+    "lesson": "True strength comes from embracing your static."
+  },
+  {
+    "id": 102,
+    "name": "exeggcute",
+    "lesson": "Greatness lies in your psychic—never forget it."
+  },
+  {
+    "id": 103,
+    "name": "exeggutor",
+    "lesson": "Greatness lies in your grass—never forget it."
+  },
+  {
+    "id": 104,
+    "name": "cubone",
+    "lesson": "Your ground is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 105,
+    "name": "marowak",
+    "lesson": "True strength comes from embracing your lightning rod."
+  },
+  {
+    "id": 106,
+    "name": "hitmonlee",
+    "lesson": "Greatness lies in your fighting—never forget it."
+  },
+  {
+    "id": 107,
+    "name": "hitmonchan",
+    "lesson": "Greatness lies in your iron fist—never forget it."
+  },
+  {
+    "id": 108,
+    "name": "lickitung",
+    "lesson": "Greatness lies in your normal—never forget it."
+  },
+  {
+    "id": 109,
+    "name": "koffing",
+    "lesson": "True strength comes from embracing your stench."
+  },
+  {
+    "id": 110,
+    "name": "weezing",
+    "lesson": "True strength comes from embracing your neutralizing gas."
+  },
+  {
+    "id": 111,
+    "name": "rhyhorn",
+    "lesson": "Your rock head is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 112,
+    "name": "rhydon",
+    "lesson": "True strength comes from embracing your lightning rod."
+  },
+  {
+    "id": 113,
+    "name": "chansey",
+    "lesson": "Greatness lies in your normal—never forget it."
+  },
+  {
+    "id": 114,
+    "name": "tangela",
+    "lesson": "Greatness lies in your leaf guard—never forget it."
+  },
+  {
+    "id": 115,
+    "name": "kangaskhan",
+    "lesson": "Your scrappy is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 116,
+    "name": "horsea",
+    "lesson": "Even in sniper, you can find growth and resilience."
+  },
+  {
+    "id": 117,
+    "name": "seadra",
+    "lesson": "In every challenge, your sniper will guide you forward."
+  },
+  {
+    "id": 118,
+    "name": "goldeen",
+    "lesson": "Greatness lies in your lightning rod—never forget it."
+  },
+  {
+    "id": 119,
+    "name": "seaking",
+    "lesson": "Your water is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 120,
+    "name": "staryu",
+    "lesson": "Even in water, you can find growth and resilience."
+  },
+  {
+    "id": 121,
+    "name": "starmie",
+    "lesson": "Greatness lies in your water—never forget it."
+  },
+  {
+    "id": 122,
+    "name": "mr-mime",
+    "lesson": "In every challenge, your soundproof will guide you forward."
+  },
+  {
+    "id": 123,
+    "name": "scyther",
+    "lesson": "Greatness lies in your swarm—never forget it."
+  },
+  {
+    "id": 124,
+    "name": "jynx",
+    "lesson": "Greatness lies in your ice—never forget it."
+  },
+  {
+    "id": 125,
+    "name": "electabuzz",
+    "lesson": "Your vital spirit is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 126,
+    "name": "magmar",
+    "lesson": "In every challenge, your flame body will guide you forward."
+  },
+  {
+    "id": 127,
+    "name": "pinsir",
+    "lesson": "Even in hyper cutter, you can find growth and resilience."
+  },
+  {
+    "id": 128,
+    "name": "tauros",
+    "lesson": "Your intimidate is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 129,
+    "name": "magikarp",
+    "lesson": "Even in swift swim, you can find growth and resilience."
+  },
+  {
+    "id": 130,
+    "name": "gyarados",
+    "lesson": "Your water is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 131,
+    "name": "lapras",
+    "lesson": "Your hydration is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 132,
+    "name": "ditto",
+    "lesson": "Greatness lies in your normal—never forget it."
+  },
+  {
+    "id": 133,
+    "name": "eevee",
+    "lesson": "Greatness lies in your adaptability—never forget it."
+  },
+  {
+    "id": 134,
+    "name": "vaporeon",
+    "lesson": "True strength comes from embracing your water absorb."
+  },
+  {
+    "id": 135,
+    "name": "jolteon",
+    "lesson": "Your quick feet is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 136,
+    "name": "flareon",
+    "lesson": "Your fire is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 137,
+    "name": "porygon",
+    "lesson": "Greatness lies in your analytic—never forget it."
+  },
+  {
+    "id": 138,
+    "name": "omanyte",
+    "lesson": "True strength comes from embracing your weak armor."
+  },
+  {
+    "id": 139,
+    "name": "omastar",
+    "lesson": "True strength comes from embracing your weak armor."
+  },
+  {
+    "id": 140,
+    "name": "kabuto",
+    "lesson": "In every challenge, your swift swim will guide you forward."
+  },
+  {
+    "id": 141,
+    "name": "kabutops",
+    "lesson": "True strength comes from embracing your battle armor."
+  },
+  {
+    "id": 142,
+    "name": "aerodactyl",
+    "lesson": "Even in pressure, you can find growth and resilience."
+  },
+  {
+    "id": 143,
+    "name": "snorlax",
+    "lesson": "Even in gluttony, you can find growth and resilience."
+  },
+  {
+    "id": 144,
+    "name": "articuno",
+    "lesson": "Your pressure is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 145,
+    "name": "zapdos",
+    "lesson": "Even in static, you can find growth and resilience."
+  },
+  {
+    "id": 146,
+    "name": "moltres",
+    "lesson": "Even in fire, you can find growth and resilience."
+  },
+  {
+    "id": 147,
+    "name": "dratini",
+    "lesson": "Even in dragon, you can find growth and resilience."
+  },
+  {
+    "id": 148,
+    "name": "dragonair",
+    "lesson": "Even in dragon, you can find growth and resilience."
+  },
+  {
+    "id": 149,
+    "name": "dragonite",
+    "lesson": "In every challenge, your flying will guide you forward."
+  },
+  {
+    "id": 150,
+    "name": "mewtwo",
+    "lesson": "Your pressure is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 151,
+    "name": "mew",
+    "lesson": "In every challenge, your psychic will guide you forward."
+  },
+  {
+    "id": 152,
+    "name": "chikorita",
+    "lesson": "Your leaf guard is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 153,
+    "name": "bayleef",
+    "lesson": "Greatness lies in your overgrow—never forget it."
+  },
+  {
+    "id": 154,
+    "name": "meganium",
+    "lesson": "True strength comes from embracing your overgrow."
+  },
+  {
+    "id": 155,
+    "name": "cyndaquil",
+    "lesson": "In every challenge, your fire will guide you forward."
+  },
+  {
+    "id": 156,
+    "name": "quilava",
+    "lesson": "Greatness lies in your flash fire—never forget it."
+  },
+  {
+    "id": 157,
+    "name": "typhlosion",
+    "lesson": "True strength comes from embracing your blaze."
+  },
+  {
+    "id": 158,
+    "name": "totodile",
+    "lesson": "True strength comes from embracing your torrent."
+  },
+  {
+    "id": 159,
+    "name": "croconaw",
+    "lesson": "Greatness lies in your water—never forget it."
+  },
+  {
+    "id": 160,
+    "name": "feraligatr",
+    "lesson": "Even in torrent, you can find growth and resilience."
+  },
+  {
+    "id": 161,
+    "name": "sentret",
+    "lesson": "In every challenge, your normal will guide you forward."
+  },
+  {
+    "id": 162,
+    "name": "furret",
+    "lesson": "Your frisk is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 163,
+    "name": "hoothoot",
+    "lesson": "In every challenge, your keen eye will guide you forward."
+  },
+  {
+    "id": 164,
+    "name": "noctowl",
+    "lesson": "Even in normal, you can find growth and resilience."
+  },
+  {
+    "id": 165,
+    "name": "ledyba",
+    "lesson": "In every challenge, your early bird will guide you forward."
+  },
+  {
+    "id": 166,
+    "name": "ledian",
+    "lesson": "True strength comes from embracing your early bird."
+  },
+  {
+    "id": 167,
+    "name": "spinarak",
+    "lesson": "Even in swarm, you can find growth and resilience."
+  },
+  {
+    "id": 168,
+    "name": "ariados",
+    "lesson": "True strength comes from embracing your poison."
+  },
+  {
+    "id": 169,
+    "name": "crobat",
+    "lesson": "Your flying is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 170,
+    "name": "chinchou",
+    "lesson": "In every challenge, your water absorb will guide you forward."
+  },
+  {
+    "id": 171,
+    "name": "lanturn",
+    "lesson": "True strength comes from embracing your electric."
+  },
+  {
+    "id": 172,
+    "name": "pichu",
+    "lesson": "In every challenge, your static will guide you forward."
+  },
+  {
+    "id": 173,
+    "name": "cleffa",
+    "lesson": "Greatness lies in your magic guard—never forget it."
+  },
+  {
+    "id": 174,
+    "name": "igglybuff",
+    "lesson": "Even in fairy, you can find growth and resilience."
+  },
+  {
+    "id": 175,
+    "name": "togepi",
+    "lesson": "True strength comes from embracing your hustle."
+  },
+  {
+    "id": 176,
+    "name": "togetic",
+    "lesson": "Greatness lies in your serene grace—never forget it."
+  },
+  {
+    "id": 177,
+    "name": "natu",
+    "lesson": "True strength comes from embracing your early bird."
+  },
+  {
+    "id": 178,
+    "name": "xatu",
+    "lesson": "True strength comes from embracing your synchronize."
+  },
+  {
+    "id": 179,
+    "name": "mareep",
+    "lesson": "In every challenge, your electric will guide you forward."
+  },
+  {
+    "id": 180,
+    "name": "flaaffy",
+    "lesson": "Your electric is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 181,
+    "name": "ampharos",
+    "lesson": "In every challenge, your plus will guide you forward."
+  },
+  {
+    "id": 182,
+    "name": "bellossom",
+    "lesson": "In every challenge, your chlorophyll will guide you forward."
+  },
+  {
+    "id": 183,
+    "name": "marill",
+    "lesson": "Greatness lies in your thick fat—never forget it."
+  },
+  {
+    "id": 184,
+    "name": "azumarill",
+    "lesson": "True strength comes from embracing your water."
+  },
+  {
+    "id": 185,
+    "name": "sudowoodo",
+    "lesson": "In every challenge, your rock head will guide you forward."
+  },
+  {
+    "id": 186,
+    "name": "politoed",
+    "lesson": "Greatness lies in your drizzle—never forget it."
+  },
+  {
+    "id": 187,
+    "name": "hoppip",
+    "lesson": "Greatness lies in your leaf guard—never forget it."
+  },
+  {
+    "id": 188,
+    "name": "skiploom",
+    "lesson": "Your infiltrator is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 189,
+    "name": "jumpluff",
+    "lesson": "Even in chlorophyll, you can find growth and resilience."
+  },
+  {
+    "id": 190,
+    "name": "aipom",
+    "lesson": "Your normal is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 191,
+    "name": "sunkern",
+    "lesson": "Greatness lies in your early bird—never forget it."
+  },
+  {
+    "id": 192,
+    "name": "sunflora",
+    "lesson": "In every challenge, your solar power will guide you forward."
+  },
+  {
+    "id": 193,
+    "name": "yanma",
+    "lesson": "In every challenge, your compound eyes will guide you forward."
+  },
+  {
+    "id": 194,
+    "name": "wooper",
+    "lesson": "Greatness lies in your unaware—never forget it."
+  },
+  {
+    "id": 195,
+    "name": "quagsire",
+    "lesson": "Greatness lies in your unaware—never forget it."
+  },
+  {
+    "id": 196,
+    "name": "espeon",
+    "lesson": "In every challenge, your magic bounce will guide you forward."
+  },
+  {
+    "id": 197,
+    "name": "umbreon",
+    "lesson": "Greatness lies in your inner focus—never forget it."
+  },
+  {
+    "id": 198,
+    "name": "murkrow",
+    "lesson": "Greatness lies in your prankster—never forget it."
+  },
+  {
+    "id": 199,
+    "name": "slowking",
+    "lesson": "Your regenerator is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 200,
+    "name": "misdreavus",
+    "lesson": "Greatness lies in your ghost—never forget it."
+  },
+  {
+    "id": 201,
+    "name": "unown",
+    "lesson": "Greatness lies in your psychic—never forget it."
+  },
+  {
+    "id": 202,
+    "name": "wobbuffet",
+    "lesson": "Your shadow tag is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 203,
+    "name": "girafarig",
+    "lesson": "Greatness lies in your psychic—never forget it."
+  },
+  {
+    "id": 204,
+    "name": "pineco",
+    "lesson": "Even in sturdy, you can find growth and resilience."
+  },
+  {
+    "id": 205,
+    "name": "forretress",
+    "lesson": "True strength comes from embracing your steel."
+  },
+  {
+    "id": 206,
+    "name": "dunsparce",
+    "lesson": "Greatness lies in your rattled—never forget it."
+  },
+  {
+    "id": 207,
+    "name": "gligar",
+    "lesson": "True strength comes from embracing your ground."
+  },
+  {
+    "id": 208,
+    "name": "steelix",
+    "lesson": "Your ground is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 209,
+    "name": "snubbull",
+    "lesson": "Greatness lies in your run away—never forget it."
+  },
+  {
+    "id": 210,
+    "name": "granbull",
+    "lesson": "True strength comes from embracing your fairy."
+  },
+  {
+    "id": 211,
+    "name": "qwilfish",
+    "lesson": "True strength comes from embracing your intimidate."
+  },
+  {
+    "id": 212,
+    "name": "scizor",
+    "lesson": "True strength comes from embracing your steel."
+  },
+  {
+    "id": 213,
+    "name": "shuckle",
+    "lesson": "Even in gluttony, you can find growth and resilience."
+  },
+  {
+    "id": 214,
+    "name": "heracross",
+    "lesson": "Even in fighting, you can find growth and resilience."
+  },
+  {
+    "id": 215,
+    "name": "sneasel",
+    "lesson": "Greatness lies in your dark—never forget it."
+  },
+  {
+    "id": 216,
+    "name": "teddiursa",
+    "lesson": "Your honey gather is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 217,
+    "name": "ursaring",
+    "lesson": "Your quick feet is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 218,
+    "name": "slugma",
+    "lesson": "True strength comes from embracing your fire."
+  },
+  {
+    "id": 219,
+    "name": "magcargo",
+    "lesson": "In every challenge, your weak armor will guide you forward."
+  },
+  {
+    "id": 220,
+    "name": "swinub",
+    "lesson": "True strength comes from embracing your thick fat."
+  },
+  {
+    "id": 221,
+    "name": "piloswine",
+    "lesson": "In every challenge, your snow cloak will guide you forward."
+  },
+  {
+    "id": 222,
+    "name": "corsola",
+    "lesson": "Greatness lies in your regenerator—never forget it."
+  },
+  {
+    "id": 223,
+    "name": "remoraid",
+    "lesson": "Even in sniper, you can find growth and resilience."
+  },
+  {
+    "id": 224,
+    "name": "octillery",
+    "lesson": "Even in suction cups, you can find growth and resilience."
+  },
+  {
+    "id": 225,
+    "name": "delibird",
+    "lesson": "Your insomnia is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 226,
+    "name": "mantine",
+    "lesson": "Your flying is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 227,
+    "name": "skarmory",
+    "lesson": "Greatness lies in your keen eye—never forget it."
+  },
+  {
+    "id": 228,
+    "name": "houndour",
+    "lesson": "Even in flash fire, you can find growth and resilience."
+  },
+  {
+    "id": 229,
+    "name": "houndoom",
+    "lesson": "In every challenge, your dark will guide you forward."
+  },
+  {
+    "id": 230,
+    "name": "kingdra",
+    "lesson": "Even in dragon, you can find growth and resilience."
+  },
+  {
+    "id": 231,
+    "name": "phanpy",
+    "lesson": "Even in sand veil, you can find growth and resilience."
+  },
+  {
+    "id": 232,
+    "name": "donphan",
+    "lesson": "In every challenge, your sturdy will guide you forward."
+  },
+  {
+    "id": 233,
+    "name": "porygon2",
+    "lesson": "Your analytic is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 234,
+    "name": "stantler",
+    "lesson": "True strength comes from embracing your normal."
+  },
+  {
+    "id": 235,
+    "name": "smeargle",
+    "lesson": "In every challenge, your technician will guide you forward."
+  },
+  {
+    "id": 236,
+    "name": "tyrogue",
+    "lesson": "Greatness lies in your guts—never forget it."
+  },
+  {
+    "id": 237,
+    "name": "hitmontop",
+    "lesson": "Greatness lies in your fighting—never forget it."
+  },
+  {
+    "id": 238,
+    "name": "smoochum",
+    "lesson": "Your forewarn is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 239,
+    "name": "elekid",
+    "lesson": "True strength comes from embracing your static."
+  },
+  {
+    "id": 240,
+    "name": "magby",
+    "lesson": "Even in fire, you can find growth and resilience."
+  },
+  {
+    "id": 241,
+    "name": "miltank",
+    "lesson": "Your normal is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 242,
+    "name": "blissey",
+    "lesson": "Greatness lies in your natural cure—never forget it."
+  },
+  {
+    "id": 243,
+    "name": "raikou",
+    "lesson": "Greatness lies in your electric—never forget it."
+  },
+  {
+    "id": 244,
+    "name": "entei",
+    "lesson": "Even in pressure, you can find growth and resilience."
+  },
+  {
+    "id": 245,
+    "name": "suicune",
+    "lesson": "Greatness lies in your pressure—never forget it."
+  },
+  {
+    "id": 246,
+    "name": "larvitar",
+    "lesson": "True strength comes from embracing your ground."
+  },
+  {
+    "id": 247,
+    "name": "pupitar",
+    "lesson": "True strength comes from embracing your ground."
+  },
+  {
+    "id": 248,
+    "name": "tyranitar",
+    "lesson": "Your rock is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 249,
+    "name": "lugia",
+    "lesson": "Greatness lies in your multiscale—never forget it."
+  },
+  {
+    "id": 250,
+    "name": "ho-oh",
+    "lesson": "True strength comes from embracing your pressure."
+  },
+  {
+    "id": 251,
+    "name": "celebi",
+    "lesson": "Greatness lies in your grass—never forget it."
+  },
+  {
+    "id": 252,
+    "name": "treecko",
+    "lesson": "In every challenge, your unburden will guide you forward."
+  },
+  {
+    "id": 253,
+    "name": "grovyle",
+    "lesson": "Your unburden is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 254,
+    "name": "sceptile",
+    "lesson": "Even in overgrow, you can find growth and resilience."
+  },
+  {
+    "id": 255,
+    "name": "torchic",
+    "lesson": "Greatness lies in your speed boost—never forget it."
+  },
+  {
+    "id": 256,
+    "name": "combusken",
+    "lesson": "In every challenge, your fighting will guide you forward."
+  },
+  {
+    "id": 257,
+    "name": "blaziken",
+    "lesson": "Your blaze is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 258,
+    "name": "mudkip",
+    "lesson": "In every challenge, your water will guide you forward."
+  },
+  {
+    "id": 259,
+    "name": "marshtomp",
+    "lesson": "In every challenge, your ground will guide you forward."
+  },
+  {
+    "id": 260,
+    "name": "swampert",
+    "lesson": "Your ground is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 261,
+    "name": "poochyena",
+    "lesson": "Even in rattled, you can find growth and resilience."
+  },
+  {
+    "id": 262,
+    "name": "mightyena",
+    "lesson": "Greatness lies in your moxie—never forget it."
+  },
+  {
+    "id": 263,
+    "name": "zigzagoon",
+    "lesson": "Even in normal, you can find growth and resilience."
+  },
+  {
+    "id": 264,
+    "name": "linoone",
+    "lesson": "True strength comes from embracing your gluttony."
+  },
+  {
+    "id": 265,
+    "name": "wurmple",
+    "lesson": "Greatness lies in your run away—never forget it."
+  },
+  {
+    "id": 266,
+    "name": "silcoon",
+    "lesson": "Greatness lies in your bug—never forget it."
+  },
+  {
+    "id": 267,
+    "name": "beautifly",
+    "lesson": "Your bug is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 268,
+    "name": "cascoon",
+    "lesson": "Your bug is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 269,
+    "name": "dustox",
+    "lesson": "Your shield dust is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 270,
+    "name": "lotad",
+    "lesson": "In every challenge, your grass will guide you forward."
+  },
+  {
+    "id": 271,
+    "name": "lombre",
+    "lesson": "Even in water, you can find growth and resilience."
+  },
+  {
+    "id": 272,
+    "name": "ludicolo",
+    "lesson": "Greatness lies in your water—never forget it."
+  },
+  {
+    "id": 273,
+    "name": "seedot",
+    "lesson": "Greatness lies in your chlorophyll—never forget it."
+  },
+  {
+    "id": 274,
+    "name": "nuzleaf",
+    "lesson": "Greatness lies in your early bird—never forget it."
+  },
+  {
+    "id": 275,
+    "name": "shiftry",
+    "lesson": "True strength comes from embracing your pickpocket."
+  },
+  {
+    "id": 276,
+    "name": "taillow",
+    "lesson": "Greatness lies in your flying—never forget it."
+  },
+  {
+    "id": 277,
+    "name": "swellow",
+    "lesson": "True strength comes from embracing your scrappy."
+  },
+  {
+    "id": 278,
+    "name": "wingull",
+    "lesson": "True strength comes from embracing your hydration."
+  },
+  {
+    "id": 279,
+    "name": "pelipper",
+    "lesson": "Greatness lies in your drizzle—never forget it."
+  },
+  {
+    "id": 280,
+    "name": "ralts",
+    "lesson": "Your telepathy is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 281,
+    "name": "kirlia",
+    "lesson": "True strength comes from embracing your trace."
+  },
+  {
+    "id": 282,
+    "name": "gardevoir",
+    "lesson": "Your fairy is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 283,
+    "name": "surskit",
+    "lesson": "Greatness lies in your water—never forget it."
+  },
+  {
+    "id": 284,
+    "name": "masquerain",
+    "lesson": "In every challenge, your flying will guide you forward."
+  },
+  {
+    "id": 285,
+    "name": "shroomish",
+    "lesson": "Greatness lies in your quick feet—never forget it."
+  },
+  {
+    "id": 286,
+    "name": "breloom",
+    "lesson": "True strength comes from embracing your poison heal."
+  },
+  {
+    "id": 287,
+    "name": "slakoth",
+    "lesson": "Greatness lies in your truant—never forget it."
+  },
+  {
+    "id": 288,
+    "name": "vigoroth",
+    "lesson": "Your normal is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 289,
+    "name": "slaking",
+    "lesson": "Your truant is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 290,
+    "name": "nincada",
+    "lesson": "Your run away is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 291,
+    "name": "ninjask",
+    "lesson": "Greatness lies in your speed boost—never forget it."
+  },
+  {
+    "id": 292,
+    "name": "shedinja",
+    "lesson": "Greatness lies in your wonder guard—never forget it."
+  },
+  {
+    "id": 293,
+    "name": "whismur",
+    "lesson": "True strength comes from embracing your rattled."
+  },
+  {
+    "id": 294,
+    "name": "loudred",
+    "lesson": "Even in normal, you can find growth and resilience."
+  },
+  {
+    "id": 295,
+    "name": "exploud",
+    "lesson": "In every challenge, your normal will guide you forward."
+  },
+  {
+    "id": 296,
+    "name": "makuhita",
+    "lesson": "Even in sheer force, you can find growth and resilience."
+  },
+  {
+    "id": 297,
+    "name": "hariyama",
+    "lesson": "In every challenge, your guts will guide you forward."
+  },
+  {
+    "id": 298,
+    "name": "azurill",
+    "lesson": "In every challenge, your normal will guide you forward."
+  },
+  {
+    "id": 299,
+    "name": "nosepass",
+    "lesson": "In every challenge, your sturdy will guide you forward."
+  },
+  {
+    "id": 300,
+    "name": "skitty",
+    "lesson": "Your normalize is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 301,
+    "name": "delcatty",
+    "lesson": "True strength comes from embracing your wonder skin."
+  },
+  {
+    "id": 302,
+    "name": "sableye",
+    "lesson": "Even in dark, you can find growth and resilience."
+  },
+  {
+    "id": 303,
+    "name": "mawile",
+    "lesson": "Greatness lies in your fairy—never forget it."
+  },
+  {
+    "id": 304,
+    "name": "aron",
+    "lesson": "In every challenge, your rock will guide you forward."
+  },
+  {
+    "id": 305,
+    "name": "lairon",
+    "lesson": "In every challenge, your steel will guide you forward."
+  },
+  {
+    "id": 306,
+    "name": "aggron",
+    "lesson": "Even in heavy metal, you can find growth and resilience."
+  },
+  {
+    "id": 307,
+    "name": "meditite",
+    "lesson": "In every challenge, your telepathy will guide you forward."
+  },
+  {
+    "id": 308,
+    "name": "medicham",
+    "lesson": "In every challenge, your psychic will guide you forward."
+  },
+  {
+    "id": 309,
+    "name": "electrike",
+    "lesson": "Even in static, you can find growth and resilience."
+  },
+  {
+    "id": 310,
+    "name": "manectric",
+    "lesson": "Even in lightning rod, you can find growth and resilience."
+  },
+  {
+    "id": 311,
+    "name": "plusle",
+    "lesson": "Even in lightning rod, you can find growth and resilience."
+  },
+  {
+    "id": 312,
+    "name": "minun",
+    "lesson": "Even in volt absorb, you can find growth and resilience."
+  },
+  {
+    "id": 313,
+    "name": "volbeat",
+    "lesson": "Your bug is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 314,
+    "name": "illumise",
+    "lesson": "In every challenge, your bug will guide you forward."
+  },
+  {
+    "id": 315,
+    "name": "roselia",
+    "lesson": "Greatness lies in your poison—never forget it."
+  },
+  {
+    "id": 316,
+    "name": "gulpin",
+    "lesson": "Your gluttony is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 317,
+    "name": "swalot",
+    "lesson": "True strength comes from embracing your poison."
+  },
+  {
+    "id": 318,
+    "name": "carvanha",
+    "lesson": "Even in dark, you can find growth and resilience."
+  },
+  {
+    "id": 319,
+    "name": "sharpedo",
+    "lesson": "Even in speed boost, you can find growth and resilience."
+  },
+  {
+    "id": 320,
+    "name": "wailmer",
+    "lesson": "In every challenge, your pressure will guide you forward."
+  },
+  {
+    "id": 321,
+    "name": "wailord",
+    "lesson": "Greatness lies in your water veil—never forget it."
+  },
+  {
+    "id": 322,
+    "name": "numel",
+    "lesson": "In every challenge, your fire will guide you forward."
+  },
+  {
+    "id": 323,
+    "name": "camerupt",
+    "lesson": "Your anger point is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 324,
+    "name": "torkoal",
+    "lesson": "In every challenge, your fire will guide you forward."
+  },
+  {
+    "id": 325,
+    "name": "spoink",
+    "lesson": "Even in gluttony, you can find growth and resilience."
+  },
+  {
+    "id": 326,
+    "name": "grumpig",
+    "lesson": "True strength comes from embracing your psychic."
+  },
+  {
+    "id": 327,
+    "name": "spinda",
+    "lesson": "True strength comes from embracing your tangled feet."
+  },
+  {
+    "id": 328,
+    "name": "trapinch",
+    "lesson": "Greatness lies in your hyper cutter—never forget it."
+  },
+  {
+    "id": 329,
+    "name": "vibrava",
+    "lesson": "Greatness lies in your levitate—never forget it."
+  },
+  {
+    "id": 330,
+    "name": "flygon",
+    "lesson": "Even in levitate, you can find growth and resilience."
+  },
+  {
+    "id": 331,
+    "name": "cacnea",
+    "lesson": "Your sand veil is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 332,
+    "name": "cacturne",
+    "lesson": "Even in sand veil, you can find growth and resilience."
+  },
+  {
+    "id": 333,
+    "name": "swablu",
+    "lesson": "Your cloud nine is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 334,
+    "name": "altaria",
+    "lesson": "Even in dragon, you can find growth and resilience."
+  },
+  {
+    "id": 335,
+    "name": "zangoose",
+    "lesson": "Even in immunity, you can find growth and resilience."
+  },
+  {
+    "id": 336,
+    "name": "seviper",
+    "lesson": "Greatness lies in your shed skin—never forget it."
+  },
+  {
+    "id": 337,
+    "name": "lunatone",
+    "lesson": "True strength comes from embracing your psychic."
+  },
+  {
+    "id": 338,
+    "name": "solrock",
+    "lesson": "In every challenge, your levitate will guide you forward."
+  },
+  {
+    "id": 339,
+    "name": "barboach",
+    "lesson": "True strength comes from embracing your oblivious."
+  },
+  {
+    "id": 340,
+    "name": "whiscash",
+    "lesson": "Your ground is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 341,
+    "name": "corphish",
+    "lesson": "Your shell armor is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 342,
+    "name": "crawdaunt",
+    "lesson": "In every challenge, your dark will guide you forward."
+  },
+  {
+    "id": 343,
+    "name": "baltoy",
+    "lesson": "Even in psychic, you can find growth and resilience."
+  },
+  {
+    "id": 344,
+    "name": "claydol",
+    "lesson": "In every challenge, your levitate will guide you forward."
+  },
+  {
+    "id": 345,
+    "name": "lileep",
+    "lesson": "Your storm drain is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 346,
+    "name": "cradily",
+    "lesson": "In every challenge, your suction cups will guide you forward."
+  },
+  {
+    "id": 347,
+    "name": "anorith",
+    "lesson": "Even in bug, you can find growth and resilience."
+  },
+  {
+    "id": 348,
+    "name": "armaldo",
+    "lesson": "Your rock is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 349,
+    "name": "feebas",
+    "lesson": "Greatness lies in your oblivious—never forget it."
+  },
+  {
+    "id": 350,
+    "name": "milotic",
+    "lesson": "Even in marvel scale, you can find growth and resilience."
+  },
+  {
+    "id": 351,
+    "name": "castform",
+    "lesson": "In every challenge, your normal will guide you forward."
+  },
+  {
+    "id": 352,
+    "name": "kecleon",
+    "lesson": "True strength comes from embracing your normal."
+  },
+  {
+    "id": 353,
+    "name": "shuppet",
+    "lesson": "Greatness lies in your cursed body—never forget it."
+  },
+  {
+    "id": 354,
+    "name": "banette",
+    "lesson": "In every challenge, your cursed body will guide you forward."
+  },
+  {
+    "id": 355,
+    "name": "duskull",
+    "lesson": "True strength comes from embracing your levitate."
+  },
+  {
+    "id": 356,
+    "name": "dusclops",
+    "lesson": "Your frisk is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 357,
+    "name": "tropius",
+    "lesson": "Even in solar power, you can find growth and resilience."
+  },
+  {
+    "id": 358,
+    "name": "chimecho",
+    "lesson": "True strength comes from embracing your psychic."
+  },
+  {
+    "id": 359,
+    "name": "absol",
+    "lesson": "Even in dark, you can find growth and resilience."
+  },
+  {
+    "id": 360,
+    "name": "wynaut",
+    "lesson": "Even in shadow tag, you can find growth and resilience."
+  },
+  {
+    "id": 361,
+    "name": "snorunt",
+    "lesson": "In every challenge, your ice will guide you forward."
+  },
+  {
+    "id": 362,
+    "name": "glalie",
+    "lesson": "Greatness lies in your moody—never forget it."
+  },
+  {
+    "id": 363,
+    "name": "spheal",
+    "lesson": "Even in oblivious, you can find growth and resilience."
+  },
+  {
+    "id": 364,
+    "name": "sealeo",
+    "lesson": "True strength comes from embracing your ice body."
+  },
+  {
+    "id": 365,
+    "name": "walrein",
+    "lesson": "Greatness lies in your ice—never forget it."
+  },
+  {
+    "id": 366,
+    "name": "clamperl",
+    "lesson": "Your water is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 367,
+    "name": "huntail",
+    "lesson": "True strength comes from embracing your water veil."
+  },
+  {
+    "id": 368,
+    "name": "gorebyss",
+    "lesson": "Your water is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 369,
+    "name": "relicanth",
+    "lesson": "In every challenge, your rock will guide you forward."
+  },
+  {
+    "id": 370,
+    "name": "luvdisc",
+    "lesson": "In every challenge, your water will guide you forward."
+  },
+  {
+    "id": 371,
+    "name": "bagon",
+    "lesson": "Even in dragon, you can find growth and resilience."
+  },
+  {
+    "id": 372,
+    "name": "shelgon",
+    "lesson": "Greatness lies in your rock head—never forget it."
+  },
+  {
+    "id": 373,
+    "name": "salamence",
+    "lesson": "Greatness lies in your intimidate—never forget it."
+  },
+  {
+    "id": 374,
+    "name": "beldum",
+    "lesson": "Your clear body is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 375,
+    "name": "metang",
+    "lesson": "Your clear body is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 376,
+    "name": "metagross",
+    "lesson": "Even in psychic, you can find growth and resilience."
+  },
+  {
+    "id": 377,
+    "name": "regirock",
+    "lesson": "In every challenge, your clear body will guide you forward."
+  },
+  {
+    "id": 378,
+    "name": "regice",
+    "lesson": "In every challenge, your ice body will guide you forward."
+  },
+  {
+    "id": 379,
+    "name": "registeel",
+    "lesson": "Even in steel, you can find growth and resilience."
+  },
+  {
+    "id": 380,
+    "name": "latias",
+    "lesson": "Even in dragon, you can find growth and resilience."
+  },
+  {
+    "id": 381,
+    "name": "latios",
+    "lesson": "True strength comes from embracing your levitate."
+  },
+  {
+    "id": 382,
+    "name": "kyogre",
+    "lesson": "Greatness lies in your drizzle—never forget it."
+  },
+  {
+    "id": 383,
+    "name": "groudon",
+    "lesson": "Greatness lies in your ground—never forget it."
+  },
+  {
+    "id": 384,
+    "name": "rayquaza",
+    "lesson": "Greatness lies in your air lock—never forget it."
+  },
+  {
+    "id": 385,
+    "name": "jirachi",
+    "lesson": "Your psychic is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 386,
+    "name": "deoxys-normal",
+    "lesson": "Greatness lies in your pressure—never forget it."
+  },
+  {
+    "id": 387,
+    "name": "turtwig",
+    "lesson": "Your grass is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 388,
+    "name": "grotle",
+    "lesson": "Your grass is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 389,
+    "name": "torterra",
+    "lesson": "Greatness lies in your shell armor—never forget it."
+  },
+  {
+    "id": 390,
+    "name": "chimchar",
+    "lesson": "Even in iron fist, you can find growth and resilience."
+  },
+  {
+    "id": 391,
+    "name": "monferno",
+    "lesson": "Greatness lies in your iron fist—never forget it."
+  },
+  {
+    "id": 392,
+    "name": "infernape",
+    "lesson": "Even in blaze, you can find growth and resilience."
+  },
+  {
+    "id": 393,
+    "name": "piplup",
+    "lesson": "Your water is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 394,
+    "name": "prinplup",
+    "lesson": "Greatness lies in your competitive—never forget it."
+  },
+  {
+    "id": 395,
+    "name": "empoleon",
+    "lesson": "Your competitive is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 396,
+    "name": "starly",
+    "lesson": "Greatness lies in your normal—never forget it."
+  },
+  {
+    "id": 397,
+    "name": "staravia",
+    "lesson": "Your normal is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 398,
+    "name": "staraptor",
+    "lesson": "Even in reckless, you can find growth and resilience."
+  },
+  {
+    "id": 399,
+    "name": "bidoof",
+    "lesson": "Even in unaware, you can find growth and resilience."
+  },
+  {
+    "id": 400,
+    "name": "bibarel",
+    "lesson": "Even in moody, you can find growth and resilience."
+  },
+  {
+    "id": 401,
+    "name": "kricketot",
+    "lesson": "In every challenge, your bug will guide you forward."
+  },
+  {
+    "id": 402,
+    "name": "kricketune",
+    "lesson": "Your bug is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 403,
+    "name": "shinx",
+    "lesson": "True strength comes from embracing your guts."
+  },
+  {
+    "id": 404,
+    "name": "luxio",
+    "lesson": "Even in electric, you can find growth and resilience."
+  },
+  {
+    "id": 405,
+    "name": "luxray",
+    "lesson": "Even in rivalry, you can find growth and resilience."
+  },
+  {
+    "id": 406,
+    "name": "budew",
+    "lesson": "Your grass is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 407,
+    "name": "roserade",
+    "lesson": "True strength comes from embracing your poison point."
+  },
+  {
+    "id": 408,
+    "name": "cranidos",
+    "lesson": "Your rock is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 409,
+    "name": "rampardos",
+    "lesson": "True strength comes from embracing your sheer force."
+  },
+  {
+    "id": 410,
+    "name": "shieldon",
+    "lesson": "Your rock is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 411,
+    "name": "bastiodon",
+    "lesson": "Greatness lies in your steel—never forget it."
+  },
+  {
+    "id": 412,
+    "name": "burmy",
+    "lesson": "In every challenge, your bug will guide you forward."
+  },
+  {
+    "id": 413,
+    "name": "wormadam-plant",
+    "lesson": "In every challenge, your anticipation will guide you forward."
+  },
+  {
+    "id": 414,
+    "name": "mothim",
+    "lesson": "Even in flying, you can find growth and resilience."
+  },
+  {
+    "id": 415,
+    "name": "combee",
+    "lesson": "True strength comes from embracing your bug."
+  },
+  {
+    "id": 416,
+    "name": "vespiquen",
+    "lesson": "Even in flying, you can find growth and resilience."
+  },
+  {
+    "id": 417,
+    "name": "pachirisu",
+    "lesson": "True strength comes from embracing your run away."
+  },
+  {
+    "id": 418,
+    "name": "buizel",
+    "lesson": "In every challenge, your water veil will guide you forward."
+  },
+  {
+    "id": 419,
+    "name": "floatzel",
+    "lesson": "Greatness lies in your water—never forget it."
+  },
+  {
+    "id": 420,
+    "name": "cherubi",
+    "lesson": "Greatness lies in your chlorophyll—never forget it."
+  },
+  {
+    "id": 421,
+    "name": "cherrim",
+    "lesson": "Your grass is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 422,
+    "name": "shellos",
+    "lesson": "True strength comes from embracing your storm drain."
+  },
+  {
+    "id": 423,
+    "name": "gastrodon",
+    "lesson": "Even in sand force, you can find growth and resilience."
+  },
+  {
+    "id": 424,
+    "name": "ambipom",
+    "lesson": "True strength comes from embracing your normal."
+  },
+  {
+    "id": 425,
+    "name": "drifloon",
+    "lesson": "Your aftermath is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 426,
+    "name": "drifblim",
+    "lesson": "In every challenge, your flying will guide you forward."
+  },
+  {
+    "id": 427,
+    "name": "buneary",
+    "lesson": "Greatness lies in your limber—never forget it."
+  },
+  {
+    "id": 428,
+    "name": "lopunny",
+    "lesson": "Your klutz is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 429,
+    "name": "mismagius",
+    "lesson": "True strength comes from embracing your ghost."
+  },
+  {
+    "id": 430,
+    "name": "honchkrow",
+    "lesson": "Your flying is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 431,
+    "name": "glameow",
+    "lesson": "Your keen eye is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 432,
+    "name": "purugly",
+    "lesson": "In every challenge, your defiant will guide you forward."
+  },
+  {
+    "id": 433,
+    "name": "chingling",
+    "lesson": "Even in psychic, you can find growth and resilience."
+  },
+  {
+    "id": 434,
+    "name": "stunky",
+    "lesson": "Your aftermath is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 435,
+    "name": "skuntank",
+    "lesson": "Even in keen eye, you can find growth and resilience."
+  },
+  {
+    "id": 436,
+    "name": "bronzor",
+    "lesson": "Even in steel, you can find growth and resilience."
+  },
+  {
+    "id": 437,
+    "name": "bronzong",
+    "lesson": "Even in heatproof, you can find growth and resilience."
+  },
+  {
+    "id": 438,
+    "name": "bonsly",
+    "lesson": "True strength comes from embracing your rock head."
+  },
+  {
+    "id": 439,
+    "name": "mime-jr",
+    "lesson": "Your psychic is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 440,
+    "name": "happiny",
+    "lesson": "Your serene grace is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 441,
+    "name": "chatot",
+    "lesson": "Even in flying, you can find growth and resilience."
+  },
+  {
+    "id": 442,
+    "name": "spiritomb",
+    "lesson": "True strength comes from embracing your ghost."
+  },
+  {
+    "id": 443,
+    "name": "gible",
+    "lesson": "Even in ground, you can find growth and resilience."
+  },
+  {
+    "id": 444,
+    "name": "gabite",
+    "lesson": "Greatness lies in your rough skin—never forget it."
+  },
+  {
+    "id": 445,
+    "name": "garchomp",
+    "lesson": "Your sand veil is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 446,
+    "name": "munchlax",
+    "lesson": "Even in normal, you can find growth and resilience."
+  },
+  {
+    "id": 447,
+    "name": "riolu",
+    "lesson": "True strength comes from embracing your inner focus."
+  },
+  {
+    "id": 448,
+    "name": "lucario",
+    "lesson": "Greatness lies in your steel—never forget it."
+  },
+  {
+    "id": 449,
+    "name": "hippopotas",
+    "lesson": "In every challenge, your sand stream will guide you forward."
+  },
+  {
+    "id": 450,
+    "name": "hippowdon",
+    "lesson": "True strength comes from embracing your ground."
+  },
+  {
+    "id": 451,
+    "name": "skorupi",
+    "lesson": "True strength comes from embracing your keen eye."
+  },
+  {
+    "id": 452,
+    "name": "drapion",
+    "lesson": "In every challenge, your battle armor will guide you forward."
+  },
+  {
+    "id": 453,
+    "name": "croagunk",
+    "lesson": "In every challenge, your fighting will guide you forward."
+  },
+  {
+    "id": 454,
+    "name": "toxicroak",
+    "lesson": "Greatness lies in your fighting—never forget it."
+  },
+  {
+    "id": 455,
+    "name": "carnivine",
+    "lesson": "Even in levitate, you can find growth and resilience."
+  },
+  {
+    "id": 456,
+    "name": "finneon",
+    "lesson": "Greatness lies in your water veil—never forget it."
+  },
+  {
+    "id": 457,
+    "name": "lumineon",
+    "lesson": "Your swift swim is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 458,
+    "name": "mantyke",
+    "lesson": "Your swift swim is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 459,
+    "name": "snover",
+    "lesson": "In every challenge, your soundproof will guide you forward."
+  },
+  {
+    "id": 460,
+    "name": "abomasnow",
+    "lesson": "True strength comes from embracing your ice."
+  },
+  {
+    "id": 461,
+    "name": "weavile",
+    "lesson": "Even in dark, you can find growth and resilience."
+  },
+  {
+    "id": 462,
+    "name": "magnezone",
+    "lesson": "True strength comes from embracing your sturdy."
+  },
+  {
+    "id": 463,
+    "name": "lickilicky",
+    "lesson": "Greatness lies in your normal—never forget it."
+  },
+  {
+    "id": 464,
+    "name": "rhyperior",
+    "lesson": "Even in lightning rod, you can find growth and resilience."
+  },
+  {
+    "id": 465,
+    "name": "tangrowth",
+    "lesson": "Your grass is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 466,
+    "name": "electivire",
+    "lesson": "Your motor drive is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 467,
+    "name": "magmortar",
+    "lesson": "In every challenge, your vital spirit will guide you forward."
+  },
+  {
+    "id": 468,
+    "name": "togekiss",
+    "lesson": "Your serene grace is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 469,
+    "name": "yanmega",
+    "lesson": "Your tinted lens is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 470,
+    "name": "leafeon",
+    "lesson": "Greatness lies in your leaf guard—never forget it."
+  },
+  {
+    "id": 471,
+    "name": "glaceon",
+    "lesson": "Your ice is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 472,
+    "name": "gliscor",
+    "lesson": "Your hyper cutter is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 473,
+    "name": "mamoswine",
+    "lesson": "Greatness lies in your oblivious—never forget it."
+  },
+  {
+    "id": 474,
+    "name": "porygon-z",
+    "lesson": "Your adaptability is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 475,
+    "name": "gallade",
+    "lesson": "Greatness lies in your sharpness—never forget it."
+  },
+  {
+    "id": 476,
+    "name": "probopass",
+    "lesson": "Your sturdy is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 477,
+    "name": "dusknoir",
+    "lesson": "True strength comes from embracing your ghost."
+  },
+  {
+    "id": 478,
+    "name": "froslass",
+    "lesson": "Your ghost is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 479,
+    "name": "rotom",
+    "lesson": "Even in levitate, you can find growth and resilience."
+  },
+  {
+    "id": 480,
+    "name": "uxie",
+    "lesson": "Even in levitate, you can find growth and resilience."
+  },
+  {
+    "id": 481,
+    "name": "mesprit",
+    "lesson": "Your levitate is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 482,
+    "name": "azelf",
+    "lesson": "Your psychic is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 483,
+    "name": "dialga",
+    "lesson": "Your steel is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 484,
+    "name": "palkia",
+    "lesson": "True strength comes from embracing your water."
+  },
+  {
+    "id": 485,
+    "name": "heatran",
+    "lesson": "In every challenge, your steel will guide you forward."
+  },
+  {
+    "id": 486,
+    "name": "regigigas",
+    "lesson": "Greatness lies in your slow start—never forget it."
+  },
+  {
+    "id": 487,
+    "name": "giratina-altered",
+    "lesson": "Even in dragon, you can find growth and resilience."
+  },
+  {
+    "id": 488,
+    "name": "cresselia",
+    "lesson": "True strength comes from embracing your levitate."
+  },
+  {
+    "id": 489,
+    "name": "phione",
+    "lesson": "Your hydration is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 490,
+    "name": "manaphy",
+    "lesson": "Greatness lies in your water—never forget it."
+  },
+  {
+    "id": 491,
+    "name": "darkrai",
+    "lesson": "True strength comes from embracing your bad dreams."
+  },
+  {
+    "id": 492,
+    "name": "shaymin-land",
+    "lesson": "Even in natural cure, you can find growth and resilience."
+  },
+  {
+    "id": 493,
+    "name": "arceus",
+    "lesson": "Even in normal, you can find growth and resilience."
+  },
+  {
+    "id": 494,
+    "name": "victini",
+    "lesson": "Greatness lies in your fire—never forget it."
+  },
+  {
+    "id": 495,
+    "name": "snivy",
+    "lesson": "True strength comes from embracing your overgrow."
+  },
+  {
+    "id": 496,
+    "name": "servine",
+    "lesson": "Greatness lies in your grass—never forget it."
+  },
+  {
+    "id": 497,
+    "name": "serperior",
+    "lesson": "In every challenge, your grass will guide you forward."
+  },
+  {
+    "id": 498,
+    "name": "tepig",
+    "lesson": "In every challenge, your thick fat will guide you forward."
+  },
+  {
+    "id": 499,
+    "name": "pignite",
+    "lesson": "True strength comes from embracing your blaze."
+  },
+  {
+    "id": 500,
+    "name": "emboar",
+    "lesson": "True strength comes from embracing your fighting."
+  },
+  {
+    "id": 501,
+    "name": "oshawott",
+    "lesson": "Greatness lies in your water—never forget it."
+  },
+  {
+    "id": 502,
+    "name": "dewott",
+    "lesson": "True strength comes from embracing your torrent."
+  },
+  {
+    "id": 503,
+    "name": "samurott",
+    "lesson": "Your water is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 504,
+    "name": "patrat",
+    "lesson": "Even in analytic, you can find growth and resilience."
+  },
+  {
+    "id": 505,
+    "name": "watchog",
+    "lesson": "In every challenge, your keen eye will guide you forward."
+  },
+  {
+    "id": 506,
+    "name": "lillipup",
+    "lesson": "Even in normal, you can find growth and resilience."
+  },
+  {
+    "id": 507,
+    "name": "herdier",
+    "lesson": "Even in intimidate, you can find growth and resilience."
+  },
+  {
+    "id": 508,
+    "name": "stoutland",
+    "lesson": "Greatness lies in your intimidate—never forget it."
+  },
+  {
+    "id": 509,
+    "name": "purrloin",
+    "lesson": "Greatness lies in your prankster—never forget it."
+  },
+  {
+    "id": 510,
+    "name": "liepard",
+    "lesson": "In every challenge, your prankster will guide you forward."
+  },
+  {
+    "id": 511,
+    "name": "pansage",
+    "lesson": "In every challenge, your gluttony will guide you forward."
+  },
+  {
+    "id": 512,
+    "name": "simisage",
+    "lesson": "In every challenge, your overgrow will guide you forward."
+  },
+  {
+    "id": 513,
+    "name": "pansear",
+    "lesson": "Even in fire, you can find growth and resilience."
+  },
+  {
+    "id": 514,
+    "name": "simisear",
+    "lesson": "True strength comes from embracing your fire."
+  },
+  {
+    "id": 515,
+    "name": "panpour",
+    "lesson": "Even in torrent, you can find growth and resilience."
+  },
+  {
+    "id": 516,
+    "name": "simipour",
+    "lesson": "Your water is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 517,
+    "name": "munna",
+    "lesson": "True strength comes from embracing your synchronize."
+  },
+  {
+    "id": 518,
+    "name": "musharna",
+    "lesson": "Your telepathy is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 519,
+    "name": "pidove",
+    "lesson": "Even in normal, you can find growth and resilience."
+  },
+  {
+    "id": 520,
+    "name": "tranquill",
+    "lesson": "Even in super luck, you can find growth and resilience."
+  },
+  {
+    "id": 521,
+    "name": "unfezant",
+    "lesson": "Even in flying, you can find growth and resilience."
+  },
+  {
+    "id": 522,
+    "name": "blitzle",
+    "lesson": "Even in sap sipper, you can find growth and resilience."
+  },
+  {
+    "id": 523,
+    "name": "zebstrika",
+    "lesson": "Even in lightning rod, you can find growth and resilience."
+  },
+  {
+    "id": 524,
+    "name": "roggenrola",
+    "lesson": "Even in weak armor, you can find growth and resilience."
+  },
+  {
+    "id": 525,
+    "name": "boldore",
+    "lesson": "Greatness lies in your sand force—never forget it."
+  },
+  {
+    "id": 526,
+    "name": "gigalith",
+    "lesson": "True strength comes from embracing your sand stream."
+  },
+  {
+    "id": 527,
+    "name": "woobat",
+    "lesson": "Greatness lies in your klutz—never forget it."
+  },
+  {
+    "id": 528,
+    "name": "swoobat",
+    "lesson": "Your flying is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 529,
+    "name": "drilbur",
+    "lesson": "Your ground is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 530,
+    "name": "excadrill",
+    "lesson": "Even in steel, you can find growth and resilience."
+  },
+  {
+    "id": 531,
+    "name": "audino",
+    "lesson": "Your normal is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 532,
+    "name": "timburr",
+    "lesson": "In every challenge, your sheer force will guide you forward."
+  },
+  {
+    "id": 533,
+    "name": "gurdurr",
+    "lesson": "Greatness lies in your guts—never forget it."
+  },
+  {
+    "id": 534,
+    "name": "conkeldurr",
+    "lesson": "In every challenge, your iron fist will guide you forward."
+  },
+  {
+    "id": 535,
+    "name": "tympole",
+    "lesson": "True strength comes from embracing your swift swim."
+  },
+  {
+    "id": 536,
+    "name": "palpitoad",
+    "lesson": "True strength comes from embracing your water."
+  },
+  {
+    "id": 537,
+    "name": "seismitoad",
+    "lesson": "In every challenge, your water will guide you forward."
+  },
+  {
+    "id": 538,
+    "name": "throh",
+    "lesson": "True strength comes from embracing your inner focus."
+  },
+  {
+    "id": 539,
+    "name": "sawk",
+    "lesson": "Even in inner focus, you can find growth and resilience."
+  },
+  {
+    "id": 540,
+    "name": "sewaddle",
+    "lesson": "Your chlorophyll is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 541,
+    "name": "swadloon",
+    "lesson": "True strength comes from embracing your grass."
+  },
+  {
+    "id": 542,
+    "name": "leavanny",
+    "lesson": "Your bug is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 543,
+    "name": "venipede",
+    "lesson": "In every challenge, your swarm will guide you forward."
+  },
+  {
+    "id": 544,
+    "name": "whirlipede",
+    "lesson": "Greatness lies in your poison point—never forget it."
+  },
+  {
+    "id": 545,
+    "name": "scolipede",
+    "lesson": "In every challenge, your speed boost will guide you forward."
+  },
+  {
+    "id": 546,
+    "name": "cottonee",
+    "lesson": "Greatness lies in your fairy—never forget it."
+  },
+  {
+    "id": 547,
+    "name": "whimsicott",
+    "lesson": "Even in prankster, you can find growth and resilience."
+  },
+  {
+    "id": 548,
+    "name": "petilil",
+    "lesson": "Greatness lies in your leaf guard—never forget it."
+  },
+  {
+    "id": 549,
+    "name": "lilligant",
+    "lesson": "Greatness lies in your chlorophyll—never forget it."
+  },
+  {
+    "id": 550,
+    "name": "basculin-red-striped",
+    "lesson": "Your reckless is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 551,
+    "name": "sandile",
+    "lesson": "Greatness lies in your dark—never forget it."
+  },
+  {
+    "id": 552,
+    "name": "krokorok",
+    "lesson": "Even in anger point, you can find growth and resilience."
+  },
+  {
+    "id": 553,
+    "name": "krookodile",
+    "lesson": "In every challenge, your anger point will guide you forward."
+  },
+  {
+    "id": 554,
+    "name": "darumaka",
+    "lesson": "Even in fire, you can find growth and resilience."
+  },
+  {
+    "id": 555,
+    "name": "darmanitan-standard",
+    "lesson": "Greatness lies in your sheer force—never forget it."
+  },
+  {
+    "id": 556,
+    "name": "maractus",
+    "lesson": "Greatness lies in your storm drain—never forget it."
+  },
+  {
+    "id": 557,
+    "name": "dwebble",
+    "lesson": "In every challenge, your shell armor will guide you forward."
+  },
+  {
+    "id": 558,
+    "name": "crustle",
+    "lesson": "Even in shell armor, you can find growth and resilience."
+  },
+  {
+    "id": 559,
+    "name": "scraggy",
+    "lesson": "True strength comes from embracing your moxie."
+  },
+  {
+    "id": 560,
+    "name": "scrafty",
+    "lesson": "In every challenge, your fighting will guide you forward."
+  },
+  {
+    "id": 561,
+    "name": "sigilyph",
+    "lesson": "Greatness lies in your magic guard—never forget it."
+  },
+  {
+    "id": 562,
+    "name": "yamask",
+    "lesson": "Your mummy is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 563,
+    "name": "cofagrigus",
+    "lesson": "True strength comes from embracing your ghost."
+  },
+  {
+    "id": 564,
+    "name": "tirtouga",
+    "lesson": "True strength comes from embracing your sturdy."
+  },
+  {
+    "id": 565,
+    "name": "carracosta",
+    "lesson": "Your sturdy is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 566,
+    "name": "archen",
+    "lesson": "True strength comes from embracing your flying."
+  },
+  {
+    "id": 567,
+    "name": "archeops",
+    "lesson": "Even in rock, you can find growth and resilience."
+  },
+  {
+    "id": 568,
+    "name": "trubbish",
+    "lesson": "Greatness lies in your aftermath—never forget it."
+  },
+  {
+    "id": 569,
+    "name": "garbodor",
+    "lesson": "In every challenge, your stench will guide you forward."
+  },
+  {
+    "id": 570,
+    "name": "zorua",
+    "lesson": "Greatness lies in your illusion—never forget it."
+  },
+  {
+    "id": 571,
+    "name": "zoroark",
+    "lesson": "Even in dark, you can find growth and resilience."
+  },
+  {
+    "id": 572,
+    "name": "minccino",
+    "lesson": "Even in skill link, you can find growth and resilience."
+  },
+  {
+    "id": 573,
+    "name": "cinccino",
+    "lesson": "Your cute charm is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 574,
+    "name": "gothita",
+    "lesson": "True strength comes from embracing your competitive."
+  },
+  {
+    "id": 575,
+    "name": "gothorita",
+    "lesson": "In every challenge, your frisk will guide you forward."
+  },
+  {
+    "id": 576,
+    "name": "gothitelle",
+    "lesson": "Even in psychic, you can find growth and resilience."
+  },
+  {
+    "id": 577,
+    "name": "solosis",
+    "lesson": "Even in overcoat, you can find growth and resilience."
+  },
+  {
+    "id": 578,
+    "name": "duosion",
+    "lesson": "Your psychic is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 579,
+    "name": "reuniclus",
+    "lesson": "Even in psychic, you can find growth and resilience."
+  },
+  {
+    "id": 580,
+    "name": "ducklett",
+    "lesson": "Your keen eye is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 581,
+    "name": "swanna",
+    "lesson": "In every challenge, your water will guide you forward."
+  },
+  {
+    "id": 582,
+    "name": "vanillite",
+    "lesson": "Even in ice body, you can find growth and resilience."
+  },
+  {
+    "id": 583,
+    "name": "vanillish",
+    "lesson": "Greatness lies in your weak armor—never forget it."
+  },
+  {
+    "id": 584,
+    "name": "vanilluxe",
+    "lesson": "Your ice is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 585,
+    "name": "deerling",
+    "lesson": "Greatness lies in your serene grace—never forget it."
+  },
+  {
+    "id": 586,
+    "name": "sawsbuck",
+    "lesson": "Even in serene grace, you can find growth and resilience."
+  },
+  {
+    "id": 587,
+    "name": "emolga",
+    "lesson": "Even in flying, you can find growth and resilience."
+  },
+  {
+    "id": 588,
+    "name": "karrablast",
+    "lesson": "Your shed skin is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 589,
+    "name": "escavalier",
+    "lesson": "True strength comes from embracing your bug."
+  },
+  {
+    "id": 590,
+    "name": "foongus",
+    "lesson": "Greatness lies in your poison—never forget it."
+  },
+  {
+    "id": 591,
+    "name": "amoonguss",
+    "lesson": "Your effect spore is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 592,
+    "name": "frillish",
+    "lesson": "True strength comes from embracing your cursed body."
+  },
+  {
+    "id": 593,
+    "name": "jellicent",
+    "lesson": "In every challenge, your ghost will guide you forward."
+  },
+  {
+    "id": 594,
+    "name": "alomomola",
+    "lesson": "In every challenge, your water will guide you forward."
+  },
+  {
+    "id": 595,
+    "name": "joltik",
+    "lesson": "Your compound eyes is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 596,
+    "name": "galvantula",
+    "lesson": "Your unnerve is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 597,
+    "name": "ferroseed",
+    "lesson": "Greatness lies in your grass—never forget it."
+  },
+  {
+    "id": 598,
+    "name": "ferrothorn",
+    "lesson": "Greatness lies in your iron barbs—never forget it."
+  },
+  {
+    "id": 599,
+    "name": "klink",
+    "lesson": "Even in clear body, you can find growth and resilience."
+  },
+  {
+    "id": 600,
+    "name": "klang",
+    "lesson": "True strength comes from embracing your clear body."
+  },
+  {
+    "id": 601,
+    "name": "klinklang",
+    "lesson": "Even in minus, you can find growth and resilience."
+  },
+  {
+    "id": 602,
+    "name": "tynamo",
+    "lesson": "In every challenge, your levitate will guide you forward."
+  },
+  {
+    "id": 603,
+    "name": "eelektrik",
+    "lesson": "Your electric is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 604,
+    "name": "eelektross",
+    "lesson": "True strength comes from embracing your levitate."
+  },
+  {
+    "id": 605,
+    "name": "elgyem",
+    "lesson": "Greatness lies in your analytic—never forget it."
+  },
+  {
+    "id": 606,
+    "name": "beheeyem",
+    "lesson": "Greatness lies in your synchronize—never forget it."
+  },
+  {
+    "id": 607,
+    "name": "litwick",
+    "lesson": "True strength comes from embracing your ghost."
+  },
+  {
+    "id": 608,
+    "name": "lampent",
+    "lesson": "Greatness lies in your ghost—never forget it."
+  },
+  {
+    "id": 609,
+    "name": "chandelure",
+    "lesson": "Even in flash fire, you can find growth and resilience."
+  },
+  {
+    "id": 610,
+    "name": "axew",
+    "lesson": "Even in rivalry, you can find growth and resilience."
+  },
+  {
+    "id": 611,
+    "name": "fraxure",
+    "lesson": "Even in mold breaker, you can find growth and resilience."
+  },
+  {
+    "id": 612,
+    "name": "haxorus",
+    "lesson": "In every challenge, your rivalry will guide you forward."
+  },
+  {
+    "id": 613,
+    "name": "cubchoo",
+    "lesson": "In every challenge, your ice will guide you forward."
+  },
+  {
+    "id": 614,
+    "name": "beartic",
+    "lesson": "True strength comes from embracing your swift swim."
+  },
+  {
+    "id": 615,
+    "name": "cryogonal",
+    "lesson": "Your levitate is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 616,
+    "name": "shelmet",
+    "lesson": "Greatness lies in your hydration—never forget it."
+  },
+  {
+    "id": 617,
+    "name": "accelgor",
+    "lesson": "In every challenge, your hydration will guide you forward."
+  },
+  {
+    "id": 618,
+    "name": "stunfisk",
+    "lesson": "Even in electric, you can find growth and resilience."
+  },
+  {
+    "id": 619,
+    "name": "mienfoo",
+    "lesson": "True strength comes from embracing your inner focus."
+  },
+  {
+    "id": 620,
+    "name": "mienshao",
+    "lesson": "Even in fighting, you can find growth and resilience."
+  },
+  {
+    "id": 621,
+    "name": "druddigon",
+    "lesson": "Greatness lies in your mold breaker—never forget it."
+  },
+  {
+    "id": 622,
+    "name": "golett",
+    "lesson": "True strength comes from embracing your no guard."
+  },
+  {
+    "id": 623,
+    "name": "golurk",
+    "lesson": "In every challenge, your ground will guide you forward."
+  },
+  {
+    "id": 624,
+    "name": "pawniard",
+    "lesson": "Greatness lies in your defiant—never forget it."
+  },
+  {
+    "id": 625,
+    "name": "bisharp",
+    "lesson": "True strength comes from embracing your steel."
+  },
+  {
+    "id": 626,
+    "name": "bouffalant",
+    "lesson": "True strength comes from embracing your normal."
+  },
+  {
+    "id": 627,
+    "name": "rufflet",
+    "lesson": "Greatness lies in your flying—never forget it."
+  },
+  {
+    "id": 628,
+    "name": "braviary",
+    "lesson": "Your normal is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 629,
+    "name": "vullaby",
+    "lesson": "Greatness lies in your dark—never forget it."
+  },
+  {
+    "id": 630,
+    "name": "mandibuzz",
+    "lesson": "Even in flying, you can find growth and resilience."
+  },
+  {
+    "id": 631,
+    "name": "heatmor",
+    "lesson": "True strength comes from embracing your gluttony."
+  },
+  {
+    "id": 632,
+    "name": "durant",
+    "lesson": "Even in bug, you can find growth and resilience."
+  },
+  {
+    "id": 633,
+    "name": "deino",
+    "lesson": "Even in dark, you can find growth and resilience."
+  },
+  {
+    "id": 634,
+    "name": "zweilous",
+    "lesson": "Your hustle is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 635,
+    "name": "hydreigon",
+    "lesson": "Your dragon is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 636,
+    "name": "larvesta",
+    "lesson": "Your bug is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 637,
+    "name": "volcarona",
+    "lesson": "Even in fire, you can find growth and resilience."
+  },
+  {
+    "id": 638,
+    "name": "cobalion",
+    "lesson": "Even in justified, you can find growth and resilience."
+  },
+  {
+    "id": 639,
+    "name": "terrakion",
+    "lesson": "Greatness lies in your rock—never forget it."
+  },
+  {
+    "id": 640,
+    "name": "virizion",
+    "lesson": "True strength comes from embracing your grass."
+  },
+  {
+    "id": 641,
+    "name": "tornadus-incarnate",
+    "lesson": "Your defiant is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 642,
+    "name": "thundurus-incarnate",
+    "lesson": "Greatness lies in your flying—never forget it."
+  },
+  {
+    "id": 643,
+    "name": "reshiram",
+    "lesson": "In every challenge, your dragon will guide you forward."
+  },
+  {
+    "id": 644,
+    "name": "zekrom",
+    "lesson": "In every challenge, your teravolt will guide you forward."
+  },
+  {
+    "id": 645,
+    "name": "landorus-incarnate",
+    "lesson": "Greatness lies in your sand force—never forget it."
+  },
+  {
+    "id": 646,
+    "name": "kyurem",
+    "lesson": "Even in dragon, you can find growth and resilience."
+  },
+  {
+    "id": 647,
+    "name": "keldeo-ordinary",
+    "lesson": "Your fighting is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 648,
+    "name": "meloetta-aria",
+    "lesson": "Your psychic is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 649,
+    "name": "genesect",
+    "lesson": "True strength comes from embracing your bug."
+  },
+  {
+    "id": 650,
+    "name": "chespin",
+    "lesson": "In every challenge, your bulletproof will guide you forward."
+  },
+  {
+    "id": 651,
+    "name": "quilladin",
+    "lesson": "Your overgrow is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 652,
+    "name": "chesnaught",
+    "lesson": "True strength comes from embracing your bulletproof."
+  },
+  {
+    "id": 653,
+    "name": "fennekin",
+    "lesson": "Your fire is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 654,
+    "name": "braixen",
+    "lesson": "In every challenge, your magician will guide you forward."
+  },
+  {
+    "id": 655,
+    "name": "delphox",
+    "lesson": "True strength comes from embracing your fire."
+  },
+  {
+    "id": 656,
+    "name": "froakie",
+    "lesson": "True strength comes from embracing your water."
+  },
+  {
+    "id": 657,
+    "name": "frogadier",
+    "lesson": "True strength comes from embracing your protean."
+  },
+  {
+    "id": 658,
+    "name": "greninja",
+    "lesson": "Greatness lies in your dark—never forget it."
+  },
+  {
+    "id": 659,
+    "name": "bunnelby",
+    "lesson": "Your pickup is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 660,
+    "name": "diggersby",
+    "lesson": "True strength comes from embracing your pickup."
+  },
+  {
+    "id": 661,
+    "name": "fletchling",
+    "lesson": "True strength comes from embracing your flying."
+  },
+  {
+    "id": 662,
+    "name": "fletchinder",
+    "lesson": "Greatness lies in your gale wings—never forget it."
+  },
+  {
+    "id": 663,
+    "name": "talonflame",
+    "lesson": "Your gale wings is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 664,
+    "name": "scatterbug",
+    "lesson": "In every challenge, your compound eyes will guide you forward."
+  },
+  {
+    "id": 665,
+    "name": "spewpa",
+    "lesson": "In every challenge, your friend guard will guide you forward."
+  },
+  {
+    "id": 666,
+    "name": "vivillon",
+    "lesson": "Greatness lies in your compound eyes—never forget it."
+  },
+  {
+    "id": 667,
+    "name": "litleo",
+    "lesson": "Your moxie is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 668,
+    "name": "pyroar",
+    "lesson": "In every challenge, your moxie will guide you forward."
+  },
+  {
+    "id": 669,
+    "name": "flabebe",
+    "lesson": "Your fairy is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 670,
+    "name": "floette",
+    "lesson": "True strength comes from embracing your fairy."
+  },
+  {
+    "id": 671,
+    "name": "florges",
+    "lesson": "In every challenge, your symbiosis will guide you forward."
+  },
+  {
+    "id": 672,
+    "name": "skiddo",
+    "lesson": "In every challenge, your grass will guide you forward."
+  },
+  {
+    "id": 673,
+    "name": "gogoat",
+    "lesson": "In every challenge, your grass pelt will guide you forward."
+  },
+  {
+    "id": 674,
+    "name": "pancham",
+    "lesson": "True strength comes from embracing your scrappy."
+  },
+  {
+    "id": 675,
+    "name": "pangoro",
+    "lesson": "In every challenge, your dark will guide you forward."
+  },
+  {
+    "id": 676,
+    "name": "furfrou",
+    "lesson": "True strength comes from embracing your normal."
+  },
+  {
+    "id": 677,
+    "name": "espurr",
+    "lesson": "Greatness lies in your keen eye—never forget it."
+  },
+  {
+    "id": 678,
+    "name": "meowstic-male",
+    "lesson": "Your keen eye is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 679,
+    "name": "honedge",
+    "lesson": "Even in no guard, you can find growth and resilience."
+  },
+  {
+    "id": 680,
+    "name": "doublade",
+    "lesson": "True strength comes from embracing your no guard."
+  },
+  {
+    "id": 681,
+    "name": "aegislash-shield",
+    "lesson": "Even in stance change, you can find growth and resilience."
+  },
+  {
+    "id": 682,
+    "name": "spritzee",
+    "lesson": "Even in healer, you can find growth and resilience."
+  },
+  {
+    "id": 683,
+    "name": "aromatisse",
+    "lesson": "Greatness lies in your healer—never forget it."
+  },
+  {
+    "id": 684,
+    "name": "swirlix",
+    "lesson": "Greatness lies in your sweet veil—never forget it."
+  },
+  {
+    "id": 685,
+    "name": "slurpuff",
+    "lesson": "True strength comes from embracing your unburden."
+  },
+  {
+    "id": 686,
+    "name": "inkay",
+    "lesson": "True strength comes from embracing your dark."
+  },
+  {
+    "id": 687,
+    "name": "malamar",
+    "lesson": "In every challenge, your infiltrator will guide you forward."
+  },
+  {
+    "id": 688,
+    "name": "binacle",
+    "lesson": "In every challenge, your rock will guide you forward."
+  },
+  {
+    "id": 689,
+    "name": "barbaracle",
+    "lesson": "Even in rock, you can find growth and resilience."
+  },
+  {
+    "id": 690,
+    "name": "skrelp",
+    "lesson": "In every challenge, your poison touch will guide you forward."
+  },
+  {
+    "id": 691,
+    "name": "dragalge",
+    "lesson": "In every challenge, your poison touch will guide you forward."
+  },
+  {
+    "id": 692,
+    "name": "clauncher",
+    "lesson": "In every challenge, your mega launcher will guide you forward."
+  },
+  {
+    "id": 693,
+    "name": "clawitzer",
+    "lesson": "In every challenge, your mega launcher will guide you forward."
+  },
+  {
+    "id": 694,
+    "name": "helioptile",
+    "lesson": "Greatness lies in your sand veil—never forget it."
+  },
+  {
+    "id": 695,
+    "name": "heliolisk",
+    "lesson": "Even in solar power, you can find growth and resilience."
+  },
+  {
+    "id": 696,
+    "name": "tyrunt",
+    "lesson": "In every challenge, your sturdy will guide you forward."
+  },
+  {
+    "id": 697,
+    "name": "tyrantrum",
+    "lesson": "In every challenge, your dragon will guide you forward."
+  },
+  {
+    "id": 698,
+    "name": "amaura",
+    "lesson": "Greatness lies in your rock—never forget it."
+  },
+  {
+    "id": 699,
+    "name": "aurorus",
+    "lesson": "Your refrigerate is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 700,
+    "name": "sylveon",
+    "lesson": "Even in fairy, you can find growth and resilience."
+  },
+  {
+    "id": 701,
+    "name": "hawlucha",
+    "lesson": "Even in unburden, you can find growth and resilience."
+  },
+  {
+    "id": 702,
+    "name": "dedenne",
+    "lesson": "True strength comes from embracing your electric."
+  },
+  {
+    "id": 703,
+    "name": "carbink",
+    "lesson": "Your rock is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 704,
+    "name": "goomy",
+    "lesson": "True strength comes from embracing your dragon."
+  },
+  {
+    "id": 705,
+    "name": "sliggoo",
+    "lesson": "True strength comes from embracing your dragon."
+  },
+  {
+    "id": 706,
+    "name": "goodra",
+    "lesson": "Greatness lies in your dragon—never forget it."
+  },
+  {
+    "id": 707,
+    "name": "klefki",
+    "lesson": "Even in prankster, you can find growth and resilience."
+  },
+  {
+    "id": 708,
+    "name": "phantump",
+    "lesson": "Greatness lies in your harvest—never forget it."
+  },
+  {
+    "id": 709,
+    "name": "trevenant",
+    "lesson": "Greatness lies in your grass—never forget it."
+  },
+  {
+    "id": 710,
+    "name": "pumpkaboo-average",
+    "lesson": "Even in insomnia, you can find growth and resilience."
+  },
+  {
+    "id": 711,
+    "name": "gourgeist-average",
+    "lesson": "Greatness lies in your pickup—never forget it."
+  },
+  {
+    "id": 712,
+    "name": "bergmite",
+    "lesson": "True strength comes from embracing your ice body."
+  },
+  {
+    "id": 713,
+    "name": "avalugg",
+    "lesson": "Your own tempo is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 714,
+    "name": "noibat",
+    "lesson": "Your flying is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 715,
+    "name": "noivern",
+    "lesson": "Your frisk is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 716,
+    "name": "xerneas",
+    "lesson": "Greatness lies in your fairy—never forget it."
+  },
+  {
+    "id": 717,
+    "name": "yveltal",
+    "lesson": "Greatness lies in your dark—never forget it."
+  },
+  {
+    "id": 718,
+    "name": "zygarde-50",
+    "lesson": "Even in ground, you can find growth and resilience."
+  },
+  {
+    "id": 719,
+    "name": "diancie",
+    "lesson": "In every challenge, your clear body will guide you forward."
+  },
+  {
+    "id": 720,
+    "name": "hoopa",
+    "lesson": "In every challenge, your magician will guide you forward."
+  },
+  {
+    "id": 721,
+    "name": "volcanion",
+    "lesson": "In every challenge, your water will guide you forward."
+  },
+  {
+    "id": 722,
+    "name": "rowlet",
+    "lesson": "In every challenge, your long reach will guide you forward."
+  },
+  {
+    "id": 723,
+    "name": "dartrix",
+    "lesson": "In every challenge, your overgrow will guide you forward."
+  },
+  {
+    "id": 724,
+    "name": "decidueye",
+    "lesson": "Greatness lies in your ghost—never forget it."
+  },
+  {
+    "id": 725,
+    "name": "litten",
+    "lesson": "Your blaze is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 726,
+    "name": "torracat",
+    "lesson": "Greatness lies in your blaze—never forget it."
+  },
+  {
+    "id": 727,
+    "name": "incineroar",
+    "lesson": "In every challenge, your dark will guide you forward."
+  },
+  {
+    "id": 728,
+    "name": "popplio",
+    "lesson": "Even in water, you can find growth and resilience."
+  },
+  {
+    "id": 729,
+    "name": "brionne",
+    "lesson": "Even in water, you can find growth and resilience."
+  },
+  {
+    "id": 730,
+    "name": "primarina",
+    "lesson": "In every challenge, your liquid voice will guide you forward."
+  },
+  {
+    "id": 731,
+    "name": "pikipek",
+    "lesson": "Even in flying, you can find growth and resilience."
+  },
+  {
+    "id": 732,
+    "name": "trumbeak",
+    "lesson": "True strength comes from embracing your normal."
+  },
+  {
+    "id": 733,
+    "name": "toucannon",
+    "lesson": "Your skill link is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 734,
+    "name": "yungoos",
+    "lesson": "In every challenge, your strong jaw will guide you forward."
+  },
+  {
+    "id": 735,
+    "name": "gumshoos",
+    "lesson": "In every challenge, your normal will guide you forward."
+  },
+  {
+    "id": 736,
+    "name": "grubbin",
+    "lesson": "Your swarm is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 737,
+    "name": "charjabug",
+    "lesson": "In every challenge, your electric will guide you forward."
+  },
+  {
+    "id": 738,
+    "name": "vikavolt",
+    "lesson": "Even in electric, you can find growth and resilience."
+  },
+  {
+    "id": 739,
+    "name": "crabrawler",
+    "lesson": "Greatness lies in your hyper cutter—never forget it."
+  },
+  {
+    "id": 740,
+    "name": "crabominable",
+    "lesson": "In every challenge, your fighting will guide you forward."
+  },
+  {
+    "id": 741,
+    "name": "oricorio-baile",
+    "lesson": "In every challenge, your dancer will guide you forward."
+  },
+  {
+    "id": 742,
+    "name": "cutiefly",
+    "lesson": "Greatness lies in your bug—never forget it."
+  },
+  {
+    "id": 743,
+    "name": "ribombee",
+    "lesson": "Greatness lies in your sweet veil—never forget it."
+  },
+  {
+    "id": 744,
+    "name": "rockruff",
+    "lesson": "True strength comes from embracing your steadfast."
+  },
+  {
+    "id": 745,
+    "name": "lycanroc-midday",
+    "lesson": "True strength comes from embracing your rock."
+  },
+  {
+    "id": 746,
+    "name": "wishiwashi-solo",
+    "lesson": "Greatness lies in your water—never forget it."
+  },
+  {
+    "id": 747,
+    "name": "mareanie",
+    "lesson": "Even in regenerator, you can find growth and resilience."
+  },
+  {
+    "id": 748,
+    "name": "toxapex",
+    "lesson": "Greatness lies in your poison—never forget it."
+  },
+  {
+    "id": 749,
+    "name": "mudbray",
+    "lesson": "Even in inner focus, you can find growth and resilience."
+  },
+  {
+    "id": 750,
+    "name": "mudsdale",
+    "lesson": "In every challenge, your ground will guide you forward."
+  },
+  {
+    "id": 751,
+    "name": "dewpider",
+    "lesson": "Greatness lies in your water absorb—never forget it."
+  },
+  {
+    "id": 752,
+    "name": "araquanid",
+    "lesson": "Even in water absorb, you can find growth and resilience."
+  },
+  {
+    "id": 753,
+    "name": "fomantis",
+    "lesson": "In every challenge, your contrary will guide you forward."
+  },
+  {
+    "id": 754,
+    "name": "lurantis",
+    "lesson": "Greatness lies in your contrary—never forget it."
+  },
+  {
+    "id": 755,
+    "name": "morelull",
+    "lesson": "True strength comes from embracing your illuminate."
+  },
+  {
+    "id": 756,
+    "name": "shiinotic",
+    "lesson": "In every challenge, your effect spore will guide you forward."
+  },
+  {
+    "id": 757,
+    "name": "salandit",
+    "lesson": "Greatness lies in your poison—never forget it."
+  },
+  {
+    "id": 758,
+    "name": "salazzle",
+    "lesson": "True strength comes from embracing your oblivious."
+  },
+  {
+    "id": 759,
+    "name": "stufful",
+    "lesson": "In every challenge, your fluffy will guide you forward."
+  },
+  {
+    "id": 760,
+    "name": "bewear",
+    "lesson": "In every challenge, your unnerve will guide you forward."
+  },
+  {
+    "id": 761,
+    "name": "bounsweet",
+    "lesson": "In every challenge, your grass will guide you forward."
+  },
+  {
+    "id": 762,
+    "name": "steenee",
+    "lesson": "Even in leaf guard, you can find growth and resilience."
+  },
+  {
+    "id": 763,
+    "name": "tsareena",
+    "lesson": "In every challenge, your queenly majesty will guide you forward."
+  },
+  {
+    "id": 764,
+    "name": "comfey",
+    "lesson": "Even in flower veil, you can find growth and resilience."
+  },
+  {
+    "id": 765,
+    "name": "oranguru",
+    "lesson": "True strength comes from embracing your normal."
+  },
+  {
+    "id": 766,
+    "name": "passimian",
+    "lesson": "Your fighting is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 767,
+    "name": "wimpod",
+    "lesson": "Greatness lies in your wimp out—never forget it."
+  },
+  {
+    "id": 768,
+    "name": "golisopod",
+    "lesson": "Even in emergency exit, you can find growth and resilience."
+  },
+  {
+    "id": 769,
+    "name": "sandygast",
+    "lesson": "Even in water compaction, you can find growth and resilience."
+  },
+  {
+    "id": 770,
+    "name": "palossand",
+    "lesson": "Your water compaction is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 771,
+    "name": "pyukumuku",
+    "lesson": "In every challenge, your water will guide you forward."
+  },
+  {
+    "id": 772,
+    "name": "type-null",
+    "lesson": "Even in normal, you can find growth and resilience."
+  },
+  {
+    "id": 773,
+    "name": "silvally",
+    "lesson": "True strength comes from embracing your normal."
+  },
+  {
+    "id": 774,
+    "name": "minior-red-meteor",
+    "lesson": "True strength comes from embracing your flying."
+  },
+  {
+    "id": 775,
+    "name": "komala",
+    "lesson": "True strength comes from embracing your comatose."
+  },
+  {
+    "id": 776,
+    "name": "turtonator",
+    "lesson": "True strength comes from embracing your shell armor."
+  },
+  {
+    "id": 777,
+    "name": "togedemaru",
+    "lesson": "True strength comes from embracing your sturdy."
+  },
+  {
+    "id": 778,
+    "name": "mimikyu-disguised",
+    "lesson": "Your fairy is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 779,
+    "name": "bruxish",
+    "lesson": "Greatness lies in your strong jaw—never forget it."
+  },
+  {
+    "id": 780,
+    "name": "drampa",
+    "lesson": "Greatness lies in your dragon—never forget it."
+  },
+  {
+    "id": 781,
+    "name": "dhelmise",
+    "lesson": "Even in grass, you can find growth and resilience."
+  },
+  {
+    "id": 782,
+    "name": "jangmo-o",
+    "lesson": "Even in bulletproof, you can find growth and resilience."
+  },
+  {
+    "id": 783,
+    "name": "hakamo-o",
+    "lesson": "Your fighting is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 784,
+    "name": "kommo-o",
+    "lesson": "True strength comes from embracing your soundproof."
+  },
+  {
+    "id": 785,
+    "name": "tapu-koko",
+    "lesson": "Greatness lies in your fairy—never forget it."
+  },
+  {
+    "id": 786,
+    "name": "tapu-lele",
+    "lesson": "True strength comes from embracing your fairy."
+  },
+  {
+    "id": 787,
+    "name": "tapu-bulu",
+    "lesson": "In every challenge, your grassy surge will guide you forward."
+  },
+  {
+    "id": 788,
+    "name": "tapu-fini",
+    "lesson": "Greatness lies in your water—never forget it."
+  },
+  {
+    "id": 789,
+    "name": "cosmog",
+    "lesson": "In every challenge, your psychic will guide you forward."
+  },
+  {
+    "id": 790,
+    "name": "cosmoem",
+    "lesson": "True strength comes from embracing your sturdy."
+  },
+  {
+    "id": 791,
+    "name": "solgaleo",
+    "lesson": "In every challenge, your steel will guide you forward."
+  },
+  {
+    "id": 792,
+    "name": "lunala",
+    "lesson": "Greatness lies in your shadow shield—never forget it."
+  },
+  {
+    "id": 793,
+    "name": "nihilego",
+    "lesson": "In every challenge, your poison will guide you forward."
+  },
+  {
+    "id": 794,
+    "name": "buzzwole",
+    "lesson": "Your fighting is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 795,
+    "name": "pheromosa",
+    "lesson": "Greatness lies in your beast boost—never forget it."
+  },
+  {
+    "id": 796,
+    "name": "xurkitree",
+    "lesson": "In every challenge, your electric will guide you forward."
+  },
+  {
+    "id": 797,
+    "name": "celesteela",
+    "lesson": "Your flying is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 798,
+    "name": "kartana",
+    "lesson": "Greatness lies in your beast boost—never forget it."
+  },
+  {
+    "id": 799,
+    "name": "guzzlord",
+    "lesson": "Greatness lies in your dark—never forget it."
+  },
+  {
+    "id": 800,
+    "name": "necrozma",
+    "lesson": "In every challenge, your psychic will guide you forward."
+  },
+  {
+    "id": 801,
+    "name": "magearna",
+    "lesson": "Greatness lies in your soul heart—never forget it."
+  },
+  {
+    "id": 802,
+    "name": "marshadow",
+    "lesson": "In every challenge, your technician will guide you forward."
+  },
+  {
+    "id": 803,
+    "name": "poipole",
+    "lesson": "Greatness lies in your beast boost—never forget it."
+  },
+  {
+    "id": 804,
+    "name": "naganadel",
+    "lesson": "True strength comes from embracing your dragon."
+  },
+  {
+    "id": 805,
+    "name": "stakataka",
+    "lesson": "True strength comes from embracing your steel."
+  },
+  {
+    "id": 806,
+    "name": "blacephalon",
+    "lesson": "Your ghost is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 807,
+    "name": "zeraora",
+    "lesson": "In every challenge, your volt absorb will guide you forward."
+  },
+  {
+    "id": 808,
+    "name": "meltan",
+    "lesson": "Greatness lies in your magnet pull—never forget it."
+  },
+  {
+    "id": 809,
+    "name": "melmetal",
+    "lesson": "Your steel is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 810,
+    "name": "grookey",
+    "lesson": "True strength comes from embracing your grassy surge."
+  },
+  {
+    "id": 811,
+    "name": "thwackey",
+    "lesson": "True strength comes from embracing your grass."
+  },
+  {
+    "id": 812,
+    "name": "rillaboom",
+    "lesson": "In every challenge, your grass will guide you forward."
+  },
+  {
+    "id": 813,
+    "name": "scorbunny",
+    "lesson": "Even in libero, you can find growth and resilience."
+  },
+  {
+    "id": 814,
+    "name": "raboot",
+    "lesson": "True strength comes from embracing your fire."
+  },
+  {
+    "id": 815,
+    "name": "cinderace",
+    "lesson": "Greatness lies in your libero—never forget it."
+  },
+  {
+    "id": 816,
+    "name": "sobble",
+    "lesson": "Even in water, you can find growth and resilience."
+  },
+  {
+    "id": 817,
+    "name": "drizzile",
+    "lesson": "Your water is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 818,
+    "name": "inteleon",
+    "lesson": "True strength comes from embracing your torrent."
+  },
+  {
+    "id": 819,
+    "name": "skwovet",
+    "lesson": "In every challenge, your gluttony will guide you forward."
+  },
+  {
+    "id": 820,
+    "name": "greedent",
+    "lesson": "Your gluttony is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 821,
+    "name": "rookidee",
+    "lesson": "Even in big pecks, you can find growth and resilience."
+  },
+  {
+    "id": 822,
+    "name": "corvisquire",
+    "lesson": "In every challenge, your big pecks will guide you forward."
+  },
+  {
+    "id": 823,
+    "name": "corviknight",
+    "lesson": "Greatness lies in your mirror armor—never forget it."
+  },
+  {
+    "id": 824,
+    "name": "blipbug",
+    "lesson": "True strength comes from embracing your bug."
+  },
+  {
+    "id": 825,
+    "name": "dottler",
+    "lesson": "Greatness lies in your swarm—never forget it."
+  },
+  {
+    "id": 826,
+    "name": "orbeetle",
+    "lesson": "Your bug is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 827,
+    "name": "nickit",
+    "lesson": "Greatness lies in your stakeout—never forget it."
+  },
+  {
+    "id": 828,
+    "name": "thievul",
+    "lesson": "Even in stakeout, you can find growth and resilience."
+  },
+  {
+    "id": 829,
+    "name": "gossifleur",
+    "lesson": "True strength comes from embracing your effect spore."
+  },
+  {
+    "id": 830,
+    "name": "eldegoss",
+    "lesson": "Your cotton down is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 831,
+    "name": "wooloo",
+    "lesson": "In every challenge, your run away will guide you forward."
+  },
+  {
+    "id": 832,
+    "name": "dubwool",
+    "lesson": "Your steadfast is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 833,
+    "name": "chewtle",
+    "lesson": "Greatness lies in your water—never forget it."
+  },
+  {
+    "id": 834,
+    "name": "drednaw",
+    "lesson": "Even in shell armor, you can find growth and resilience."
+  },
+  {
+    "id": 835,
+    "name": "yamper",
+    "lesson": "Greatness lies in your rattled—never forget it."
+  },
+  {
+    "id": 836,
+    "name": "boltund",
+    "lesson": "Your strong jaw is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 837,
+    "name": "rolycoly",
+    "lesson": "Greatness lies in your flash fire—never forget it."
+  },
+  {
+    "id": 838,
+    "name": "carkol",
+    "lesson": "In every challenge, your flame body will guide you forward."
+  },
+  {
+    "id": 839,
+    "name": "coalossal",
+    "lesson": "Your rock is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 840,
+    "name": "applin",
+    "lesson": "True strength comes from embracing your gluttony."
+  },
+  {
+    "id": 841,
+    "name": "flapple",
+    "lesson": "In every challenge, your hustle will guide you forward."
+  },
+  {
+    "id": 842,
+    "name": "appletun",
+    "lesson": "Your ripen is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 843,
+    "name": "silicobra",
+    "lesson": "Greatness lies in your sand spit—never forget it."
+  },
+  {
+    "id": 844,
+    "name": "sandaconda",
+    "lesson": "Your sand spit is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 845,
+    "name": "cramorant",
+    "lesson": "True strength comes from embracing your flying."
+  },
+  {
+    "id": 846,
+    "name": "arrokuda",
+    "lesson": "Your propeller tail is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 847,
+    "name": "barraskewda",
+    "lesson": "Even in water, you can find growth and resilience."
+  },
+  {
+    "id": 848,
+    "name": "toxel",
+    "lesson": "Even in klutz, you can find growth and resilience."
+  },
+  {
+    "id": 849,
+    "name": "toxtricity-amped",
+    "lesson": "True strength comes from embracing your plus."
+  },
+  {
+    "id": 850,
+    "name": "sizzlipede",
+    "lesson": "Your flame body is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 851,
+    "name": "centiskorch",
+    "lesson": "In every challenge, your flash fire will guide you forward."
+  },
+  {
+    "id": 852,
+    "name": "clobbopus",
+    "lesson": "Your limber is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 853,
+    "name": "grapploct",
+    "lesson": "Greatness lies in your limber—never forget it."
+  },
+  {
+    "id": 854,
+    "name": "sinistea",
+    "lesson": "In every challenge, your weak armor will guide you forward."
+  },
+  {
+    "id": 855,
+    "name": "polteageist",
+    "lesson": "Even in weak armor, you can find growth and resilience."
+  },
+  {
+    "id": 856,
+    "name": "hatenna",
+    "lesson": "In every challenge, your anticipation will guide you forward."
+  },
+  {
+    "id": 857,
+    "name": "hattrem",
+    "lesson": "In every challenge, your anticipation will guide you forward."
+  },
+  {
+    "id": 858,
+    "name": "hatterene",
+    "lesson": "Your psychic is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 859,
+    "name": "impidimp",
+    "lesson": "Greatness lies in your prankster—never forget it."
+  },
+  {
+    "id": 860,
+    "name": "morgrem",
+    "lesson": "Even in fairy, you can find growth and resilience."
+  },
+  {
+    "id": 861,
+    "name": "grimmsnarl",
+    "lesson": "Your frisk is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 862,
+    "name": "obstagoon",
+    "lesson": "True strength comes from embracing your normal."
+  },
+  {
+    "id": 863,
+    "name": "perrserker",
+    "lesson": "True strength comes from embracing your steely spirit."
+  },
+  {
+    "id": 864,
+    "name": "cursola",
+    "lesson": "Even in perish body, you can find growth and resilience."
+  },
+  {
+    "id": 865,
+    "name": "sirfetchd",
+    "lesson": "True strength comes from embracing your fighting."
+  },
+  {
+    "id": 866,
+    "name": "mr-rime",
+    "lesson": "Even in ice body, you can find growth and resilience."
+  },
+  {
+    "id": 867,
+    "name": "runerigus",
+    "lesson": "Greatness lies in your wandering spirit—never forget it."
+  },
+  {
+    "id": 868,
+    "name": "milcery",
+    "lesson": "Even in fairy, you can find growth and resilience."
+  },
+  {
+    "id": 869,
+    "name": "alcremie",
+    "lesson": "In every challenge, your aroma veil will guide you forward."
+  },
+  {
+    "id": 870,
+    "name": "falinks",
+    "lesson": "In every challenge, your fighting will guide you forward."
+  },
+  {
+    "id": 871,
+    "name": "pincurchin",
+    "lesson": "Even in electric, you can find growth and resilience."
+  },
+  {
+    "id": 872,
+    "name": "snom",
+    "lesson": "True strength comes from embracing your bug."
+  },
+  {
+    "id": 873,
+    "name": "frosmoth",
+    "lesson": "In every challenge, your ice scales will guide you forward."
+  },
+  {
+    "id": 874,
+    "name": "stonjourner",
+    "lesson": "Greatness lies in your rock—never forget it."
+  },
+  {
+    "id": 875,
+    "name": "eiscue-ice",
+    "lesson": "Even in ice face, you can find growth and resilience."
+  },
+  {
+    "id": 876,
+    "name": "indeedee-male",
+    "lesson": "Your inner focus is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 877,
+    "name": "morpeko-full-belly",
+    "lesson": "Your electric is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 878,
+    "name": "cufant",
+    "lesson": "In every challenge, your heavy metal will guide you forward."
+  },
+  {
+    "id": 879,
+    "name": "copperajah",
+    "lesson": "Greatness lies in your sheer force—never forget it."
+  },
+  {
+    "id": 880,
+    "name": "dracozolt",
+    "lesson": "Your dragon is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 881,
+    "name": "arctozolt",
+    "lesson": "In every challenge, your volt absorb will guide you forward."
+  },
+  {
+    "id": 882,
+    "name": "dracovish",
+    "lesson": "In every challenge, your water will guide you forward."
+  },
+  {
+    "id": 883,
+    "name": "arctovish",
+    "lesson": "Your ice body is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 884,
+    "name": "duraludon",
+    "lesson": "True strength comes from embracing your dragon."
+  },
+  {
+    "id": 885,
+    "name": "dreepy",
+    "lesson": "Greatness lies in your cursed body—never forget it."
+  },
+  {
+    "id": 886,
+    "name": "drakloak",
+    "lesson": "Even in clear body, you can find growth and resilience."
+  },
+  {
+    "id": 887,
+    "name": "dragapult",
+    "lesson": "Greatness lies in your clear body—never forget it."
+  },
+  {
+    "id": 888,
+    "name": "zacian",
+    "lesson": "Your intrepid sword is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 889,
+    "name": "zamazenta",
+    "lesson": "Your fighting is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 890,
+    "name": "eternatus",
+    "lesson": "Your pressure is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 891,
+    "name": "kubfu",
+    "lesson": "Even in inner focus, you can find growth and resilience."
+  },
+  {
+    "id": 892,
+    "name": "urshifu-single-strike",
+    "lesson": "Your unseen fist is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 893,
+    "name": "zarude",
+    "lesson": "Greatness lies in your dark—never forget it."
+  },
+  {
+    "id": 894,
+    "name": "regieleki",
+    "lesson": "Even in electric, you can find growth and resilience."
+  },
+  {
+    "id": 895,
+    "name": "regidrago",
+    "lesson": "In every challenge, your dragon will guide you forward."
+  },
+  {
+    "id": 896,
+    "name": "glastrier",
+    "lesson": "True strength comes from embracing your chilling neigh."
+  },
+  {
+    "id": 897,
+    "name": "spectrier",
+    "lesson": "Even in grim neigh, you can find growth and resilience."
+  },
+  {
+    "id": 898,
+    "name": "calyrex",
+    "lesson": "Even in unnerve, you can find growth and resilience."
+  },
+  {
+    "id": 899,
+    "name": "wyrdeer",
+    "lesson": "Your sap sipper is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 900,
+    "name": "kleavor",
+    "lesson": "Even in sheer force, you can find growth and resilience."
+  },
+  {
+    "id": 901,
+    "name": "ursaluna",
+    "lesson": "True strength comes from embracing your bulletproof."
+  },
+  {
+    "id": 902,
+    "name": "basculegion-male",
+    "lesson": "True strength comes from embracing your mold breaker."
+  },
+  {
+    "id": 903,
+    "name": "sneasler",
+    "lesson": "Your unburden is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 904,
+    "name": "overqwil",
+    "lesson": "Greatness lies in your poison—never forget it."
+  },
+  {
+    "id": 905,
+    "name": "enamorus-incarnate",
+    "lesson": "Your fairy is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 906,
+    "name": "sprigatito",
+    "lesson": "True strength comes from embracing your overgrow."
+  },
+  {
+    "id": 907,
+    "name": "floragato",
+    "lesson": "Even in overgrow, you can find growth and resilience."
+  },
+  {
+    "id": 908,
+    "name": "meowscarada",
+    "lesson": "Your dark is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 909,
+    "name": "fuecoco",
+    "lesson": "Greatness lies in your blaze—never forget it."
+  },
+  {
+    "id": 910,
+    "name": "crocalor",
+    "lesson": "Even in unaware, you can find growth and resilience."
+  },
+  {
+    "id": 911,
+    "name": "skeledirge",
+    "lesson": "In every challenge, your fire will guide you forward."
+  },
+  {
+    "id": 912,
+    "name": "quaxly",
+    "lesson": "Your water is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 913,
+    "name": "quaxwell",
+    "lesson": "Greatness lies in your water—never forget it."
+  },
+  {
+    "id": 914,
+    "name": "quaquaval",
+    "lesson": "Greatness lies in your water—never forget it."
+  },
+  {
+    "id": 915,
+    "name": "lechonk",
+    "lesson": "In every challenge, your normal will guide you forward."
+  },
+  {
+    "id": 916,
+    "name": "oinkologne-male",
+    "lesson": "In every challenge, your normal will guide you forward."
+  },
+  {
+    "id": 917,
+    "name": "tarountula",
+    "lesson": "In every challenge, your bug will guide you forward."
+  },
+  {
+    "id": 918,
+    "name": "spidops",
+    "lesson": "In every challenge, your insomnia will guide you forward."
+  },
+  {
+    "id": 919,
+    "name": "nymble",
+    "lesson": "In every challenge, your swarm will guide you forward."
+  },
+  {
+    "id": 920,
+    "name": "lokix",
+    "lesson": "Your tinted lens is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 921,
+    "name": "pawmi",
+    "lesson": "Your static is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 922,
+    "name": "pawmo",
+    "lesson": "Even in electric, you can find growth and resilience."
+  },
+  {
+    "id": 923,
+    "name": "pawmot",
+    "lesson": "In every challenge, your fighting will guide you forward."
+  },
+  {
+    "id": 924,
+    "name": "tandemaus",
+    "lesson": "Even in run away, you can find growth and resilience."
+  },
+  {
+    "id": 925,
+    "name": "maushold-family-of-four",
+    "lesson": "Greatness lies in your friend guard—never forget it."
+  },
+  {
+    "id": 926,
+    "name": "fidough",
+    "lesson": "Greatness lies in your own tempo—never forget it."
+  },
+  {
+    "id": 927,
+    "name": "dachsbun",
+    "lesson": "Your well baked body is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 928,
+    "name": "smoliv",
+    "lesson": "Your harvest is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 929,
+    "name": "dolliv",
+    "lesson": "True strength comes from embracing your normal."
+  },
+  {
+    "id": 930,
+    "name": "arboliva",
+    "lesson": "True strength comes from embracing your normal."
+  },
+  {
+    "id": 931,
+    "name": "squawkabilly-green-plumage",
+    "lesson": "True strength comes from embracing your flying."
+  },
+  {
+    "id": 932,
+    "name": "nacli",
+    "lesson": "Your rock is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 933,
+    "name": "naclstack",
+    "lesson": "Greatness lies in your clear body—never forget it."
+  },
+  {
+    "id": 934,
+    "name": "garganacl",
+    "lesson": "Even in sturdy, you can find growth and resilience."
+  },
+  {
+    "id": 935,
+    "name": "charcadet",
+    "lesson": "Your flash fire is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 936,
+    "name": "armarouge",
+    "lesson": "True strength comes from embracing your flash fire."
+  },
+  {
+    "id": 937,
+    "name": "ceruledge",
+    "lesson": "Greatness lies in your flash fire—never forget it."
+  },
+  {
+    "id": 938,
+    "name": "tadbulb",
+    "lesson": "Your damp is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 939,
+    "name": "bellibolt",
+    "lesson": "True strength comes from embracing your static."
+  },
+  {
+    "id": 940,
+    "name": "wattrel",
+    "lesson": "True strength comes from embracing your flying."
+  },
+  {
+    "id": 941,
+    "name": "kilowattrel",
+    "lesson": "In every challenge, your electric will guide you forward."
+  },
+  {
+    "id": 942,
+    "name": "maschiff",
+    "lesson": "In every challenge, your stakeout will guide you forward."
+  },
+  {
+    "id": 943,
+    "name": "mabosstiff",
+    "lesson": "Even in intimidate, you can find growth and resilience."
+  },
+  {
+    "id": 944,
+    "name": "shroodle",
+    "lesson": "Even in pickpocket, you can find growth and resilience."
+  },
+  {
+    "id": 945,
+    "name": "grafaiai",
+    "lesson": "Greatness lies in your poison—never forget it."
+  },
+  {
+    "id": 946,
+    "name": "bramblin",
+    "lesson": "Greatness lies in your wind rider—never forget it."
+  },
+  {
+    "id": 947,
+    "name": "brambleghast",
+    "lesson": "Your grass is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 948,
+    "name": "toedscool",
+    "lesson": "Greatness lies in your ground—never forget it."
+  },
+  {
+    "id": 949,
+    "name": "toedscruel",
+    "lesson": "True strength comes from embracing your grass."
+  },
+  {
+    "id": 950,
+    "name": "klawf",
+    "lesson": "In every challenge, your shell armor will guide you forward."
+  },
+  {
+    "id": 951,
+    "name": "capsakid",
+    "lesson": "Your klutz is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 952,
+    "name": "scovillain",
+    "lesson": "Your moody is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 953,
+    "name": "rellor",
+    "lesson": "In every challenge, your bug will guide you forward."
+  },
+  {
+    "id": 954,
+    "name": "rabsca",
+    "lesson": "Greatness lies in your synchronize—never forget it."
+  },
+  {
+    "id": 955,
+    "name": "flittle",
+    "lesson": "In every challenge, your speed boost will guide you forward."
+  },
+  {
+    "id": 956,
+    "name": "espathra",
+    "lesson": "True strength comes from embracing your psychic."
+  },
+  {
+    "id": 957,
+    "name": "tinkatink",
+    "lesson": "Greatness lies in your fairy—never forget it."
+  },
+  {
+    "id": 958,
+    "name": "tinkatuff",
+    "lesson": "Greatness lies in your fairy—never forget it."
+  },
+  {
+    "id": 959,
+    "name": "tinkaton",
+    "lesson": "Your steel is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 960,
+    "name": "wiglett",
+    "lesson": "True strength comes from embracing your gooey."
+  },
+  {
+    "id": 961,
+    "name": "wugtrio",
+    "lesson": "In every challenge, your sand veil will guide you forward."
+  },
+  {
+    "id": 962,
+    "name": "bombirdier",
+    "lesson": "In every challenge, your flying will guide you forward."
+  },
+  {
+    "id": 963,
+    "name": "finizen",
+    "lesson": "Even in water, you can find growth and resilience."
+  },
+  {
+    "id": 964,
+    "name": "palafin-zero",
+    "lesson": "In every challenge, your water will guide you forward."
+  },
+  {
+    "id": 965,
+    "name": "varoom",
+    "lesson": "Even in steel, you can find growth and resilience."
+  },
+  {
+    "id": 966,
+    "name": "revavroom",
+    "lesson": "True strength comes from embracing your poison."
+  },
+  {
+    "id": 967,
+    "name": "cyclizar",
+    "lesson": "Your regenerator is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 968,
+    "name": "orthworm",
+    "lesson": "In every challenge, your sand veil will guide you forward."
+  },
+  {
+    "id": 969,
+    "name": "glimmet",
+    "lesson": "True strength comes from embracing your poison."
+  },
+  {
+    "id": 970,
+    "name": "glimmora",
+    "lesson": "Even in rock, you can find growth and resilience."
+  },
+  {
+    "id": 971,
+    "name": "greavard",
+    "lesson": "Greatness lies in your pickup—never forget it."
+  },
+  {
+    "id": 972,
+    "name": "houndstone",
+    "lesson": "True strength comes from embracing your fluffy."
+  },
+  {
+    "id": 973,
+    "name": "flamigo",
+    "lesson": "Greatness lies in your scrappy—never forget it."
+  },
+  {
+    "id": 974,
+    "name": "cetoddle",
+    "lesson": "Your sheer force is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 975,
+    "name": "cetitan",
+    "lesson": "Greatness lies in your ice—never forget it."
+  },
+  {
+    "id": 976,
+    "name": "veluza",
+    "lesson": "True strength comes from embracing your sharpness."
+  },
+  {
+    "id": 977,
+    "name": "dondozo",
+    "lesson": "Your water is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 978,
+    "name": "tatsugiri-curly",
+    "lesson": "In every challenge, your commander will guide you forward."
+  },
+  {
+    "id": 979,
+    "name": "annihilape",
+    "lesson": "Even in inner focus, you can find growth and resilience."
+  },
+  {
+    "id": 980,
+    "name": "clodsire",
+    "lesson": "Even in poison point, you can find growth and resilience."
+  },
+  {
+    "id": 981,
+    "name": "farigiraf",
+    "lesson": "True strength comes from embracing your sap sipper."
+  },
+  {
+    "id": 982,
+    "name": "dudunsparce-two-segment",
+    "lesson": "Even in normal, you can find growth and resilience."
+  },
+  {
+    "id": 983,
+    "name": "kingambit",
+    "lesson": "Your pressure is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 984,
+    "name": "great-tusk",
+    "lesson": "True strength comes from embracing your protosynthesis."
+  },
+  {
+    "id": 985,
+    "name": "scream-tail",
+    "lesson": "True strength comes from embracing your fairy."
+  },
+  {
+    "id": 986,
+    "name": "brute-bonnet",
+    "lesson": "Even in grass, you can find growth and resilience."
+  },
+  {
+    "id": 987,
+    "name": "flutter-mane",
+    "lesson": "Even in fairy, you can find growth and resilience."
+  },
+  {
+    "id": 988,
+    "name": "slither-wing",
+    "lesson": "Even in fighting, you can find growth and resilience."
+  },
+  {
+    "id": 989,
+    "name": "sandy-shocks",
+    "lesson": "Even in ground, you can find growth and resilience."
+  },
+  {
+    "id": 990,
+    "name": "iron-treads",
+    "lesson": "Your quark drive is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 991,
+    "name": "iron-bundle",
+    "lesson": "True strength comes from embracing your ice."
+  },
+  {
+    "id": 992,
+    "name": "iron-hands",
+    "lesson": "Your electric is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 993,
+    "name": "iron-jugulis",
+    "lesson": "Even in flying, you can find growth and resilience."
+  },
+  {
+    "id": 994,
+    "name": "iron-moth",
+    "lesson": "In every challenge, your fire will guide you forward."
+  },
+  {
+    "id": 995,
+    "name": "iron-thorns",
+    "lesson": "Greatness lies in your quark drive—never forget it."
+  },
+  {
+    "id": 996,
+    "name": "frigibax",
+    "lesson": "Your ice is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 997,
+    "name": "arctibax",
+    "lesson": "In every challenge, your ice body will guide you forward."
+  },
+  {
+    "id": 998,
+    "name": "baxcalibur",
+    "lesson": "True strength comes from embracing your dragon."
+  },
+  {
+    "id": 999,
+    "name": "gimmighoul",
+    "lesson": "Even in rattled, you can find growth and resilience."
+  },
+  {
+    "id": 1000,
+    "name": "gholdengo",
+    "lesson": "Even in steel, you can find growth and resilience."
+  },
+  {
+    "id": 1001,
+    "name": "wo-chien",
+    "lesson": "In every challenge, your grass will guide you forward."
+  },
+  {
+    "id": 1002,
+    "name": "chien-pao",
+    "lesson": "Greatness lies in your sword of ruin—never forget it."
+  },
+  {
+    "id": 1003,
+    "name": "ting-lu",
+    "lesson": "True strength comes from embracing your dark."
+  },
+  {
+    "id": 1004,
+    "name": "chi-yu",
+    "lesson": "Even in dark, you can find growth and resilience."
+  },
+  {
+    "id": 1005,
+    "name": "roaring-moon",
+    "lesson": "True strength comes from embracing your dark."
+  },
+  {
+    "id": 1006,
+    "name": "iron-valiant",
+    "lesson": "Even in quark drive, you can find growth and resilience."
+  },
+  {
+    "id": 1007,
+    "name": "koraidon",
+    "lesson": "Greatness lies in your fighting—never forget it."
+  },
+  {
+    "id": 1008,
+    "name": "miraidon",
+    "lesson": "True strength comes from embracing your dragon."
+  },
+  {
+    "id": 1009,
+    "name": "walking-wake",
+    "lesson": "Greatness lies in your dragon—never forget it."
+  },
+  {
+    "id": 1010,
+    "name": "iron-leaves",
+    "lesson": "In every challenge, your psychic will guide you forward."
+  },
+  {
+    "id": 1011,
+    "name": "dipplin",
+    "lesson": "Your dragon is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1012,
+    "name": "poltchageist",
+    "lesson": "Your grass is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1013,
+    "name": "sinistcha",
+    "lesson": "Even in hospitality, you can find growth and resilience."
+  },
+  {
+    "id": 1014,
+    "name": "okidogi",
+    "lesson": "True strength comes from embracing your poison."
+  },
+  {
+    "id": 1015,
+    "name": "munkidori",
+    "lesson": "In every challenge, your psychic will guide you forward."
+  },
+  {
+    "id": 1016,
+    "name": "fezandipiti",
+    "lesson": "Greatness lies in your technician—never forget it."
+  },
+  {
+    "id": 1017,
+    "name": "ogerpon",
+    "lesson": "True strength comes from embracing your grass."
+  },
+  {
+    "id": 1018,
+    "name": "archaludon",
+    "lesson": "Greatness lies in your stamina—never forget it."
+  },
+  {
+    "id": 1019,
+    "name": "hydrapple",
+    "lesson": "Your sticky hold is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1020,
+    "name": "gouging-fire",
+    "lesson": "In every challenge, your fire will guide you forward."
+  },
+  {
+    "id": 1021,
+    "name": "raging-bolt",
+    "lesson": "Greatness lies in your dragon—never forget it."
+  },
+  {
+    "id": 1022,
+    "name": "iron-boulder",
+    "lesson": "Even in psychic, you can find growth and resilience."
+  },
+  {
+    "id": 1023,
+    "name": "iron-crown",
+    "lesson": "Your psychic is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1024,
+    "name": "terapagos",
+    "lesson": "Your tera shift is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1025,
+    "name": "pecharunt",
+    "lesson": "In every challenge, your ghost will guide you forward."
+  },
+  {
+    "id": 1026,
+    "name": "deoxys-attack",
+    "lesson": "Your pressure is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1027,
+    "name": "deoxys-defense",
+    "lesson": "Even in psychic, you can find growth and resilience."
+  },
+  {
+    "id": 1028,
+    "name": "deoxys-speed",
+    "lesson": "Your pressure is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1029,
+    "name": "wormadam-sandy",
+    "lesson": "True strength comes from embracing your overcoat."
+  },
+  {
+    "id": 1030,
+    "name": "wormadam-trash",
+    "lesson": "Greatness lies in your anticipation—never forget it."
+  },
+  {
+    "id": 1031,
+    "name": "shaymin-sky",
+    "lesson": "Your serene grace is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1032,
+    "name": "giratina-origin",
+    "lesson": "Even in dragon, you can find growth and resilience."
+  },
+  {
+    "id": 1033,
+    "name": "rotom-heat",
+    "lesson": "Even in levitate, you can find growth and resilience."
+  },
+  {
+    "id": 1034,
+    "name": "rotom-wash",
+    "lesson": "True strength comes from embracing your levitate."
+  },
+  {
+    "id": 1035,
+    "name": "rotom-frost",
+    "lesson": "True strength comes from embracing your ice."
+  },
+  {
+    "id": 1036,
+    "name": "rotom-fan",
+    "lesson": "True strength comes from embracing your flying."
+  },
+  {
+    "id": 1037,
+    "name": "rotom-mow",
+    "lesson": "Greatness lies in your electric—never forget it."
+  },
+  {
+    "id": 1038,
+    "name": "castform-sunny",
+    "lesson": "Even in forecast, you can find growth and resilience."
+  },
+  {
+    "id": 1039,
+    "name": "castform-rainy",
+    "lesson": "Greatness lies in your water—never forget it."
+  },
+  {
+    "id": 1040,
+    "name": "castform-snowy",
+    "lesson": "Greatness lies in your ice—never forget it."
+  },
+  {
+    "id": 1041,
+    "name": "basculin-blue-striped",
+    "lesson": "In every challenge, your water will guide you forward."
+  },
+  {
+    "id": 1042,
+    "name": "darmanitan-zen",
+    "lesson": "Even in zen mode, you can find growth and resilience."
+  },
+  {
+    "id": 1043,
+    "name": "meloetta-pirouette",
+    "lesson": "Even in serene grace, you can find growth and resilience."
+  },
+  {
+    "id": 1044,
+    "name": "tornadus-therian",
+    "lesson": "Even in regenerator, you can find growth and resilience."
+  },
+  {
+    "id": 1045,
+    "name": "thundurus-therian",
+    "lesson": "Your volt absorb is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1046,
+    "name": "landorus-therian",
+    "lesson": "Even in intimidate, you can find growth and resilience."
+  },
+  {
+    "id": 1047,
+    "name": "kyurem-black",
+    "lesson": "In every challenge, your ice will guide you forward."
+  },
+  {
+    "id": 1048,
+    "name": "kyurem-white",
+    "lesson": "In every challenge, your ice will guide you forward."
+  },
+  {
+    "id": 1049,
+    "name": "keldeo-resolute",
+    "lesson": "Greatness lies in your justified—never forget it."
+  },
+  {
+    "id": 1050,
+    "name": "meowstic-female",
+    "lesson": "True strength comes from embracing your keen eye."
+  },
+  {
+    "id": 1051,
+    "name": "aegislash-blade",
+    "lesson": "In every challenge, your steel will guide you forward."
+  },
+  {
+    "id": 1052,
+    "name": "pumpkaboo-small",
+    "lesson": "Greatness lies in your grass—never forget it."
+  },
+  {
+    "id": 1053,
+    "name": "pumpkaboo-large",
+    "lesson": "Even in frisk, you can find growth and resilience."
+  },
+  {
+    "id": 1054,
+    "name": "pumpkaboo-super",
+    "lesson": "Even in grass, you can find growth and resilience."
+  },
+  {
+    "id": 1055,
+    "name": "gourgeist-small",
+    "lesson": "Even in frisk, you can find growth and resilience."
+  },
+  {
+    "id": 1056,
+    "name": "gourgeist-large",
+    "lesson": "True strength comes from embracing your frisk."
+  },
+  {
+    "id": 1057,
+    "name": "gourgeist-super",
+    "lesson": "In every challenge, your insomnia will guide you forward."
+  },
+  {
+    "id": 1058,
+    "name": "venusaur-mega",
+    "lesson": "True strength comes from embracing your poison."
+  },
+  {
+    "id": 1059,
+    "name": "charizard-mega-x",
+    "lesson": "Greatness lies in your dragon—never forget it."
+  },
+  {
+    "id": 1060,
+    "name": "charizard-mega-y",
+    "lesson": "Your drought is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1061,
+    "name": "blastoise-mega",
+    "lesson": "In every challenge, your mega launcher will guide you forward."
+  },
+  {
+    "id": 1062,
+    "name": "alakazam-mega",
+    "lesson": "In every challenge, your psychic will guide you forward."
+  },
+  {
+    "id": 1063,
+    "name": "gengar-mega",
+    "lesson": "Greatness lies in your shadow tag—never forget it."
+  },
+  {
+    "id": 1064,
+    "name": "kangaskhan-mega",
+    "lesson": "Greatness lies in your parental bond—never forget it."
+  },
+  {
+    "id": 1065,
+    "name": "pinsir-mega",
+    "lesson": "True strength comes from embracing your bug."
+  },
+  {
+    "id": 1066,
+    "name": "gyarados-mega",
+    "lesson": "Greatness lies in your water—never forget it."
+  },
+  {
+    "id": 1067,
+    "name": "aerodactyl-mega",
+    "lesson": "In every challenge, your tough claws will guide you forward."
+  },
+  {
+    "id": 1068,
+    "name": "mewtwo-mega-x",
+    "lesson": "Your psychic is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1069,
+    "name": "mewtwo-mega-y",
+    "lesson": "In every challenge, your insomnia will guide you forward."
+  },
+  {
+    "id": 1070,
+    "name": "ampharos-mega",
+    "lesson": "Greatness lies in your dragon—never forget it."
+  },
+  {
+    "id": 1071,
+    "name": "scizor-mega",
+    "lesson": "Your technician is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1072,
+    "name": "heracross-mega",
+    "lesson": "Even in fighting, you can find growth and resilience."
+  },
+  {
+    "id": 1073,
+    "name": "houndoom-mega",
+    "lesson": "Greatness lies in your fire—never forget it."
+  },
+  {
+    "id": 1074,
+    "name": "tyranitar-mega",
+    "lesson": "True strength comes from embracing your sand stream."
+  },
+  {
+    "id": 1075,
+    "name": "blaziken-mega",
+    "lesson": "In every challenge, your fire will guide you forward."
+  },
+  {
+    "id": 1076,
+    "name": "gardevoir-mega",
+    "lesson": "True strength comes from embracing your pixilate."
+  },
+  {
+    "id": 1077,
+    "name": "mawile-mega",
+    "lesson": "Greatness lies in your fairy—never forget it."
+  },
+  {
+    "id": 1078,
+    "name": "aggron-mega",
+    "lesson": "In every challenge, your steel will guide you forward."
+  },
+  {
+    "id": 1079,
+    "name": "medicham-mega",
+    "lesson": "Even in pure power, you can find growth and resilience."
+  },
+  {
+    "id": 1080,
+    "name": "manectric-mega",
+    "lesson": "True strength comes from embracing your electric."
+  },
+  {
+    "id": 1081,
+    "name": "banette-mega",
+    "lesson": "Even in ghost, you can find growth and resilience."
+  },
+  {
+    "id": 1082,
+    "name": "absol-mega",
+    "lesson": "In every challenge, your dark will guide you forward."
+  },
+  {
+    "id": 1083,
+    "name": "garchomp-mega",
+    "lesson": "Even in dragon, you can find growth and resilience."
+  },
+  {
+    "id": 1084,
+    "name": "lucario-mega",
+    "lesson": "Your steel is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1085,
+    "name": "abomasnow-mega",
+    "lesson": "Greatness lies in your grass—never forget it."
+  },
+  {
+    "id": 1086,
+    "name": "floette-eternal",
+    "lesson": "Your fairy is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1087,
+    "name": "latias-mega",
+    "lesson": "True strength comes from embracing your levitate."
+  },
+  {
+    "id": 1088,
+    "name": "latios-mega",
+    "lesson": "Greatness lies in your psychic—never forget it."
+  },
+  {
+    "id": 1089,
+    "name": "swampert-mega",
+    "lesson": "Greatness lies in your ground—never forget it."
+  },
+  {
+    "id": 1090,
+    "name": "sceptile-mega",
+    "lesson": "Your lightning rod is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1091,
+    "name": "sableye-mega",
+    "lesson": "Even in dark, you can find growth and resilience."
+  },
+  {
+    "id": 1092,
+    "name": "altaria-mega",
+    "lesson": "Even in pixilate, you can find growth and resilience."
+  },
+  {
+    "id": 1093,
+    "name": "gallade-mega",
+    "lesson": "Your inner focus is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1094,
+    "name": "audino-mega",
+    "lesson": "Even in fairy, you can find growth and resilience."
+  },
+  {
+    "id": 1095,
+    "name": "sharpedo-mega",
+    "lesson": "Even in dark, you can find growth and resilience."
+  },
+  {
+    "id": 1096,
+    "name": "slowbro-mega",
+    "lesson": "Even in water, you can find growth and resilience."
+  },
+  {
+    "id": 1097,
+    "name": "steelix-mega",
+    "lesson": "In every challenge, your steel will guide you forward."
+  },
+  {
+    "id": 1098,
+    "name": "pidgeot-mega",
+    "lesson": "Your no guard is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1099,
+    "name": "glalie-mega",
+    "lesson": "Even in refrigerate, you can find growth and resilience."
+  },
+  {
+    "id": 1100,
+    "name": "diancie-mega",
+    "lesson": "Even in fairy, you can find growth and resilience."
+  },
+  {
+    "id": 1101,
+    "name": "metagross-mega",
+    "lesson": "Even in steel, you can find growth and resilience."
+  },
+  {
+    "id": 1102,
+    "name": "kyogre-primal",
+    "lesson": "Even in water, you can find growth and resilience."
+  },
+  {
+    "id": 1103,
+    "name": "groudon-primal",
+    "lesson": "Even in ground, you can find growth and resilience."
+  },
+  {
+    "id": 1104,
+    "name": "rayquaza-mega",
+    "lesson": "Even in flying, you can find growth and resilience."
+  },
+  {
+    "id": 1105,
+    "name": "pikachu-rock-star",
+    "lesson": "Your lightning rod is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1106,
+    "name": "pikachu-belle",
+    "lesson": "Greatness lies in your static—never forget it."
+  },
+  {
+    "id": 1107,
+    "name": "pikachu-pop-star",
+    "lesson": "In every challenge, your static will guide you forward."
+  },
+  {
+    "id": 1108,
+    "name": "pikachu-phd",
+    "lesson": "Even in lightning rod, you can find growth and resilience."
+  },
+  {
+    "id": 1109,
+    "name": "pikachu-libre",
+    "lesson": "Greatness lies in your electric—never forget it."
+  },
+  {
+    "id": 1110,
+    "name": "pikachu-cosplay",
+    "lesson": "In every challenge, your lightning rod will guide you forward."
+  },
+  {
+    "id": 1111,
+    "name": "hoopa-unbound",
+    "lesson": "Greatness lies in your dark—never forget it."
+  },
+  {
+    "id": 1112,
+    "name": "camerupt-mega",
+    "lesson": "Even in sheer force, you can find growth and resilience."
+  },
+  {
+    "id": 1113,
+    "name": "lopunny-mega",
+    "lesson": "Your scrappy is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1114,
+    "name": "salamence-mega",
+    "lesson": "Your aerilate is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1115,
+    "name": "beedrill-mega",
+    "lesson": "Your adaptability is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1116,
+    "name": "rattata-alola",
+    "lesson": "Even in gluttony, you can find growth and resilience."
+  },
+  {
+    "id": 1117,
+    "name": "raticate-alola",
+    "lesson": "Even in normal, you can find growth and resilience."
+  },
+  {
+    "id": 1118,
+    "name": "raticate-totem-alola",
+    "lesson": "Your dark is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1119,
+    "name": "pikachu-original-cap",
+    "lesson": "Greatness lies in your static—never forget it."
+  },
+  {
+    "id": 1120,
+    "name": "pikachu-hoenn-cap",
+    "lesson": "Greatness lies in your lightning rod—never forget it."
+  },
+  {
+    "id": 1121,
+    "name": "pikachu-sinnoh-cap",
+    "lesson": "Even in electric, you can find growth and resilience."
+  },
+  {
+    "id": 1122,
+    "name": "pikachu-unova-cap",
+    "lesson": "In every challenge, your lightning rod will guide you forward."
+  },
+  {
+    "id": 1123,
+    "name": "pikachu-kalos-cap",
+    "lesson": "True strength comes from embracing your static."
+  },
+  {
+    "id": 1124,
+    "name": "pikachu-alola-cap",
+    "lesson": "True strength comes from embracing your lightning rod."
+  },
+  {
+    "id": 1125,
+    "name": "raichu-alola",
+    "lesson": "True strength comes from embracing your psychic."
+  },
+  {
+    "id": 1126,
+    "name": "sandshrew-alola",
+    "lesson": "True strength comes from embracing your ice."
+  },
+  {
+    "id": 1127,
+    "name": "sandslash-alola",
+    "lesson": "True strength comes from embracing your ice."
+  },
+  {
+    "id": 1128,
+    "name": "vulpix-alola",
+    "lesson": "Greatness lies in your ice—never forget it."
+  },
+  {
+    "id": 1129,
+    "name": "ninetales-alola",
+    "lesson": "Your fairy is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1130,
+    "name": "diglett-alola",
+    "lesson": "Even in sand veil, you can find growth and resilience."
+  },
+  {
+    "id": 1131,
+    "name": "dugtrio-alola",
+    "lesson": "In every challenge, your sand veil will guide you forward."
+  },
+  {
+    "id": 1132,
+    "name": "meowth-alola",
+    "lesson": "Greatness lies in your technician—never forget it."
+  },
+  {
+    "id": 1133,
+    "name": "persian-alola",
+    "lesson": "In every challenge, your fur coat will guide you forward."
+  },
+  {
+    "id": 1134,
+    "name": "geodude-alola",
+    "lesson": "True strength comes from embracing your electric."
+  },
+  {
+    "id": 1135,
+    "name": "graveler-alola",
+    "lesson": "Greatness lies in your electric—never forget it."
+  },
+  {
+    "id": 1136,
+    "name": "golem-alola",
+    "lesson": "Your sturdy is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1137,
+    "name": "grimer-alola",
+    "lesson": "In every challenge, your poison will guide you forward."
+  },
+  {
+    "id": 1138,
+    "name": "muk-alola",
+    "lesson": "Greatness lies in your poison—never forget it."
+  },
+  {
+    "id": 1139,
+    "name": "exeggutor-alola",
+    "lesson": "Your dragon is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1140,
+    "name": "marowak-alola",
+    "lesson": "Your ghost is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1141,
+    "name": "greninja-battle-bond",
+    "lesson": "Your water is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1142,
+    "name": "greninja-ash",
+    "lesson": "Even in water, you can find growth and resilience."
+  },
+  {
+    "id": 1143,
+    "name": "zygarde-10-power-construct",
+    "lesson": "True strength comes from embracing your ground."
+  },
+  {
+    "id": 1144,
+    "name": "zygarde-50-power-construct",
+    "lesson": "Even in dragon, you can find growth and resilience."
+  },
+  {
+    "id": 1145,
+    "name": "zygarde-complete",
+    "lesson": "True strength comes from embracing your ground."
+  },
+  {
+    "id": 1146,
+    "name": "gumshoos-totem",
+    "lesson": "Your adaptability is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1147,
+    "name": "vikavolt-totem",
+    "lesson": "True strength comes from embracing your levitate."
+  },
+  {
+    "id": 1148,
+    "name": "oricorio-pom-pom",
+    "lesson": "Greatness lies in your electric—never forget it."
+  },
+  {
+    "id": 1149,
+    "name": "oricorio-pau",
+    "lesson": "In every challenge, your dancer will guide you forward."
+  },
+  {
+    "id": 1150,
+    "name": "oricorio-sensu",
+    "lesson": "Greatness lies in your ghost—never forget it."
+  },
+  {
+    "id": 1151,
+    "name": "lycanroc-midnight",
+    "lesson": "True strength comes from embracing your vital spirit."
+  },
+  {
+    "id": 1152,
+    "name": "wishiwashi-school",
+    "lesson": "Greatness lies in your schooling—never forget it."
+  },
+  {
+    "id": 1153,
+    "name": "lurantis-totem",
+    "lesson": "Your grass is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1154,
+    "name": "salazzle-totem",
+    "lesson": "Your corrosion is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1155,
+    "name": "minior-orange-meteor",
+    "lesson": "True strength comes from embracing your flying."
+  },
+  {
+    "id": 1156,
+    "name": "minior-yellow-meteor",
+    "lesson": "True strength comes from embracing your shields down."
+  },
+  {
+    "id": 1157,
+    "name": "minior-green-meteor",
+    "lesson": "Greatness lies in your flying—never forget it."
+  },
+  {
+    "id": 1158,
+    "name": "minior-blue-meteor",
+    "lesson": "Greatness lies in your rock—never forget it."
+  },
+  {
+    "id": 1159,
+    "name": "minior-indigo-meteor",
+    "lesson": "Even in shields down, you can find growth and resilience."
+  },
+  {
+    "id": 1160,
+    "name": "minior-violet-meteor",
+    "lesson": "Greatness lies in your rock—never forget it."
+  },
+  {
+    "id": 1161,
+    "name": "minior-red",
+    "lesson": "Even in shields down, you can find growth and resilience."
+  },
+  {
+    "id": 1162,
+    "name": "minior-orange",
+    "lesson": "Greatness lies in your flying—never forget it."
+  },
+  {
+    "id": 1163,
+    "name": "minior-yellow",
+    "lesson": "Greatness lies in your shields down—never forget it."
+  },
+  {
+    "id": 1164,
+    "name": "minior-green",
+    "lesson": "Your shields down is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1165,
+    "name": "minior-blue",
+    "lesson": "In every challenge, your rock will guide you forward."
+  },
+  {
+    "id": 1166,
+    "name": "minior-indigo",
+    "lesson": "Your shields down is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1167,
+    "name": "minior-violet",
+    "lesson": "Greatness lies in your shields down—never forget it."
+  },
+  {
+    "id": 1168,
+    "name": "mimikyu-busted",
+    "lesson": "Greatness lies in your disguise—never forget it."
+  },
+  {
+    "id": 1169,
+    "name": "mimikyu-totem-disguised",
+    "lesson": "Even in ghost, you can find growth and resilience."
+  },
+  {
+    "id": 1170,
+    "name": "mimikyu-totem-busted",
+    "lesson": "Greatness lies in your ghost—never forget it."
+  },
+  {
+    "id": 1171,
+    "name": "kommo-o-totem",
+    "lesson": "Your fighting is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1172,
+    "name": "magearna-original",
+    "lesson": "True strength comes from embracing your steel."
+  },
+  {
+    "id": 1173,
+    "name": "pikachu-partner-cap",
+    "lesson": "Even in electric, you can find growth and resilience."
+  },
+  {
+    "id": 1174,
+    "name": "marowak-totem",
+    "lesson": "Greatness lies in your rock head—never forget it."
+  },
+  {
+    "id": 1175,
+    "name": "ribombee-totem",
+    "lesson": "Your shield dust is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1176,
+    "name": "rockruff-own-tempo",
+    "lesson": "True strength comes from embracing your own tempo."
+  },
+  {
+    "id": 1177,
+    "name": "lycanroc-dusk",
+    "lesson": "Greatness lies in your rock—never forget it."
+  },
+  {
+    "id": 1178,
+    "name": "araquanid-totem",
+    "lesson": "In every challenge, your bug will guide you forward."
+  },
+  {
+    "id": 1179,
+    "name": "togedemaru-totem",
+    "lesson": "Greatness lies in your iron barbs—never forget it."
+  },
+  {
+    "id": 1180,
+    "name": "necrozma-dusk",
+    "lesson": "True strength comes from embracing your steel."
+  },
+  {
+    "id": 1181,
+    "name": "necrozma-dawn",
+    "lesson": "Your psychic is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1182,
+    "name": "necrozma-ultra",
+    "lesson": "Your psychic is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1183,
+    "name": "pikachu-starter",
+    "lesson": "Greatness lies in your static—never forget it."
+  },
+  {
+    "id": 1184,
+    "name": "eevee-starter",
+    "lesson": "True strength comes from embracing your adaptability."
+  },
+  {
+    "id": 1185,
+    "name": "pikachu-world-cap",
+    "lesson": "Greatness lies in your electric—never forget it."
+  },
+  {
+    "id": 1186,
+    "name": "meowth-galar",
+    "lesson": "Even in unnerve, you can find growth and resilience."
+  },
+  {
+    "id": 1187,
+    "name": "ponyta-galar",
+    "lesson": "Even in pastel veil, you can find growth and resilience."
+  },
+  {
+    "id": 1188,
+    "name": "rapidash-galar",
+    "lesson": "Greatness lies in your psychic—never forget it."
+  },
+  {
+    "id": 1189,
+    "name": "slowpoke-galar",
+    "lesson": "True strength comes from embracing your gluttony."
+  },
+  {
+    "id": 1190,
+    "name": "slowbro-galar",
+    "lesson": "Your quick draw is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1191,
+    "name": "farfetchd-galar",
+    "lesson": "In every challenge, your steadfast will guide you forward."
+  },
+  {
+    "id": 1192,
+    "name": "weezing-galar",
+    "lesson": "Your neutralizing gas is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1193,
+    "name": "mr-mime-galar",
+    "lesson": "True strength comes from embracing your ice body."
+  },
+  {
+    "id": 1194,
+    "name": "articuno-galar",
+    "lesson": "Greatness lies in your psychic—never forget it."
+  },
+  {
+    "id": 1195,
+    "name": "zapdos-galar",
+    "lesson": "In every challenge, your flying will guide you forward."
+  },
+  {
+    "id": 1196,
+    "name": "moltres-galar",
+    "lesson": "True strength comes from embracing your flying."
+  },
+  {
+    "id": 1197,
+    "name": "slowking-galar",
+    "lesson": "In every challenge, your poison will guide you forward."
+  },
+  {
+    "id": 1198,
+    "name": "corsola-galar",
+    "lesson": "Your cursed body is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1199,
+    "name": "zigzagoon-galar",
+    "lesson": "True strength comes from embracing your dark."
+  },
+  {
+    "id": 1200,
+    "name": "linoone-galar",
+    "lesson": "True strength comes from embracing your dark."
+  },
+  {
+    "id": 1201,
+    "name": "darumaka-galar",
+    "lesson": "In every challenge, your hustle will guide you forward."
+  },
+  {
+    "id": 1202,
+    "name": "darmanitan-galar-standard",
+    "lesson": "Greatness lies in your ice—never forget it."
+  },
+  {
+    "id": 1203,
+    "name": "darmanitan-galar-zen",
+    "lesson": "Your gorilla tactics is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1204,
+    "name": "yamask-galar",
+    "lesson": "Even in wandering spirit, you can find growth and resilience."
+  },
+  {
+    "id": 1205,
+    "name": "stunfisk-galar",
+    "lesson": "In every challenge, your mimicry will guide you forward."
+  },
+  {
+    "id": 1206,
+    "name": "zygarde-10",
+    "lesson": "In every challenge, your dragon will guide you forward."
+  },
+  {
+    "id": 1207,
+    "name": "cramorant-gulping",
+    "lesson": "Greatness lies in your water—never forget it."
+  },
+  {
+    "id": 1208,
+    "name": "cramorant-gorging",
+    "lesson": "Greatness lies in your water—never forget it."
+  },
+  {
+    "id": 1209,
+    "name": "toxtricity-low-key",
+    "lesson": "Even in technician, you can find growth and resilience."
+  },
+  {
+    "id": 1210,
+    "name": "eiscue-noice",
+    "lesson": "Even in ice face, you can find growth and resilience."
+  },
+  {
+    "id": 1211,
+    "name": "indeedee-female",
+    "lesson": "Even in own tempo, you can find growth and resilience."
+  },
+  {
+    "id": 1212,
+    "name": "morpeko-hangry",
+    "lesson": "Your electric is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1213,
+    "name": "zacian-crowned",
+    "lesson": "Greatness lies in your fairy—never forget it."
+  },
+  {
+    "id": 1214,
+    "name": "zamazenta-crowned",
+    "lesson": "Greatness lies in your steel—never forget it."
+  },
+  {
+    "id": 1215,
+    "name": "eternatus-eternamax",
+    "lesson": "Greatness lies in your pressure—never forget it."
+  },
+  {
+    "id": 1216,
+    "name": "urshifu-rapid-strike",
+    "lesson": "In every challenge, your water will guide you forward."
+  },
+  {
+    "id": 1217,
+    "name": "zarude-dada",
+    "lesson": "True strength comes from embracing your dark."
+  },
+  {
+    "id": 1218,
+    "name": "calyrex-ice",
+    "lesson": "Even in ice, you can find growth and resilience."
+  },
+  {
+    "id": 1219,
+    "name": "calyrex-shadow",
+    "lesson": "Your psychic is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1220,
+    "name": "venusaur-gmax",
+    "lesson": "True strength comes from embracing your poison."
+  },
+  {
+    "id": 1221,
+    "name": "charizard-gmax",
+    "lesson": "True strength comes from embracing your fire."
+  },
+  {
+    "id": 1222,
+    "name": "blastoise-gmax",
+    "lesson": "True strength comes from embracing your rain dish."
+  },
+  {
+    "id": 1223,
+    "name": "butterfree-gmax",
+    "lesson": "Greatness lies in your bug—never forget it."
+  },
+  {
+    "id": 1224,
+    "name": "pikachu-gmax",
+    "lesson": "Even in lightning rod, you can find growth and resilience."
+  },
+  {
+    "id": 1225,
+    "name": "meowth-gmax",
+    "lesson": "True strength comes from embracing your normal."
+  },
+  {
+    "id": 1226,
+    "name": "machamp-gmax",
+    "lesson": "In every challenge, your no guard will guide you forward."
+  },
+  {
+    "id": 1227,
+    "name": "gengar-gmax",
+    "lesson": "In every challenge, your ghost will guide you forward."
+  },
+  {
+    "id": 1228,
+    "name": "kingler-gmax",
+    "lesson": "Greatness lies in your hyper cutter—never forget it."
+  },
+  {
+    "id": 1229,
+    "name": "lapras-gmax",
+    "lesson": "Greatness lies in your ice—never forget it."
+  },
+  {
+    "id": 1230,
+    "name": "eevee-gmax",
+    "lesson": "Even in normal, you can find growth and resilience."
+  },
+  {
+    "id": 1231,
+    "name": "snorlax-gmax",
+    "lesson": "Even in normal, you can find growth and resilience."
+  },
+  {
+    "id": 1232,
+    "name": "garbodor-gmax",
+    "lesson": "In every challenge, your stench will guide you forward."
+  },
+  {
+    "id": 1233,
+    "name": "melmetal-gmax",
+    "lesson": "Greatness lies in your steel—never forget it."
+  },
+  {
+    "id": 1234,
+    "name": "rillaboom-gmax",
+    "lesson": "Greatness lies in your grassy surge—never forget it."
+  },
+  {
+    "id": 1235,
+    "name": "cinderace-gmax",
+    "lesson": "True strength comes from embracing your fire."
+  },
+  {
+    "id": 1236,
+    "name": "inteleon-gmax",
+    "lesson": "Your torrent is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1237,
+    "name": "corviknight-gmax",
+    "lesson": "In every challenge, your mirror armor will guide you forward."
+  },
+  {
+    "id": 1238,
+    "name": "orbeetle-gmax",
+    "lesson": "True strength comes from embracing your swarm."
+  },
+  {
+    "id": 1239,
+    "name": "drednaw-gmax",
+    "lesson": "Even in water, you can find growth and resilience."
+  },
+  {
+    "id": 1240,
+    "name": "coalossal-gmax",
+    "lesson": "In every challenge, your flash fire will guide you forward."
+  },
+  {
+    "id": 1241,
+    "name": "flapple-gmax",
+    "lesson": "In every challenge, your gluttony will guide you forward."
+  },
+  {
+    "id": 1242,
+    "name": "appletun-gmax",
+    "lesson": "True strength comes from embracing your gluttony."
+  },
+  {
+    "id": 1243,
+    "name": "sandaconda-gmax",
+    "lesson": "Your sand veil is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1244,
+    "name": "toxtricity-amped-gmax",
+    "lesson": "Greatness lies in your poison—never forget it."
+  },
+  {
+    "id": 1245,
+    "name": "centiskorch-gmax",
+    "lesson": "True strength comes from embracing your bug."
+  },
+  {
+    "id": 1246,
+    "name": "hatterene-gmax",
+    "lesson": "Even in anticipation, you can find growth and resilience."
+  },
+  {
+    "id": 1247,
+    "name": "grimmsnarl-gmax",
+    "lesson": "True strength comes from embracing your frisk."
+  },
+  {
+    "id": 1248,
+    "name": "alcremie-gmax",
+    "lesson": "In every challenge, your aroma veil will guide you forward."
+  },
+  {
+    "id": 1249,
+    "name": "copperajah-gmax",
+    "lesson": "Greatness lies in your sheer force—never forget it."
+  },
+  {
+    "id": 1250,
+    "name": "duraludon-gmax",
+    "lesson": "Greatness lies in your dragon—never forget it."
+  },
+  {
+    "id": 1251,
+    "name": "urshifu-single-strike-gmax",
+    "lesson": "True strength comes from embracing your dark."
+  },
+  {
+    "id": 1252,
+    "name": "urshifu-rapid-strike-gmax",
+    "lesson": "Even in water, you can find growth and resilience."
+  },
+  {
+    "id": 1253,
+    "name": "toxtricity-low-key-gmax",
+    "lesson": "True strength comes from embracing your minus."
+  },
+  {
+    "id": 1254,
+    "name": "growlithe-hisui",
+    "lesson": "Your intimidate is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1255,
+    "name": "arcanine-hisui",
+    "lesson": "Even in fire, you can find growth and resilience."
+  },
+  {
+    "id": 1256,
+    "name": "voltorb-hisui",
+    "lesson": "In every challenge, your electric will guide you forward."
+  },
+  {
+    "id": 1257,
+    "name": "electrode-hisui",
+    "lesson": "In every challenge, your soundproof will guide you forward."
+  },
+  {
+    "id": 1258,
+    "name": "typhlosion-hisui",
+    "lesson": "True strength comes from embracing your ghost."
+  },
+  {
+    "id": 1259,
+    "name": "qwilfish-hisui",
+    "lesson": "Even in poison, you can find growth and resilience."
+  },
+  {
+    "id": 1260,
+    "name": "sneasel-hisui",
+    "lesson": "In every challenge, your pickpocket will guide you forward."
+  },
+  {
+    "id": 1261,
+    "name": "samurott-hisui",
+    "lesson": "Even in dark, you can find growth and resilience."
+  },
+  {
+    "id": 1262,
+    "name": "lilligant-hisui",
+    "lesson": "Greatness lies in your leaf guard—never forget it."
+  },
+  {
+    "id": 1263,
+    "name": "zorua-hisui",
+    "lesson": "Even in normal, you can find growth and resilience."
+  },
+  {
+    "id": 1264,
+    "name": "zoroark-hisui",
+    "lesson": "Even in illusion, you can find growth and resilience."
+  },
+  {
+    "id": 1265,
+    "name": "braviary-hisui",
+    "lesson": "True strength comes from embracing your psychic."
+  },
+  {
+    "id": 1266,
+    "name": "sliggoo-hisui",
+    "lesson": "Greatness lies in your sap sipper—never forget it."
+  },
+  {
+    "id": 1267,
+    "name": "goodra-hisui",
+    "lesson": "Your shell armor is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1268,
+    "name": "avalugg-hisui",
+    "lesson": "Greatness lies in your ice body—never forget it."
+  },
+  {
+    "id": 1269,
+    "name": "decidueye-hisui",
+    "lesson": "Greatness lies in your scrappy—never forget it."
+  },
+  {
+    "id": 1270,
+    "name": "dialga-origin",
+    "lesson": "True strength comes from embracing your dragon."
+  },
+  {
+    "id": 1271,
+    "name": "palkia-origin",
+    "lesson": "True strength comes from embracing your pressure."
+  },
+  {
+    "id": 1272,
+    "name": "basculin-white-striped",
+    "lesson": "Greatness lies in your rattled—never forget it."
+  },
+  {
+    "id": 1273,
+    "name": "basculegion-female",
+    "lesson": "Greatness lies in your mold breaker—never forget it."
+  },
+  {
+    "id": 1274,
+    "name": "enamorus-therian",
+    "lesson": "True strength comes from embracing your fairy."
+  },
+  {
+    "id": 1275,
+    "name": "tauros-paldea-combat-breed",
+    "lesson": "Even in intimidate, you can find growth and resilience."
+  },
+  {
+    "id": 1276,
+    "name": "tauros-paldea-blaze-breed",
+    "lesson": "True strength comes from embracing your anger point."
+  },
+  {
+    "id": 1277,
+    "name": "tauros-paldea-aqua-breed",
+    "lesson": "Your fighting is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1278,
+    "name": "wooper-paldea",
+    "lesson": "Greatness lies in your poison point—never forget it."
+  },
+  {
+    "id": 1279,
+    "name": "oinkologne-female",
+    "lesson": "Greatness lies in your gluttony—never forget it."
+  },
+  {
+    "id": 1280,
+    "name": "dudunsparce-three-segment",
+    "lesson": "Even in run away, you can find growth and resilience."
+  },
+  {
+    "id": 1281,
+    "name": "palafin-hero",
+    "lesson": "In every challenge, your zero to hero will guide you forward."
+  },
+  {
+    "id": 1282,
+    "name": "maushold-family-of-three",
+    "lesson": "Even in friend guard, you can find growth and resilience."
+  },
+  {
+    "id": 1283,
+    "name": "tatsugiri-droopy",
+    "lesson": "True strength comes from embracing your dragon."
+  },
+  {
+    "id": 1284,
+    "name": "tatsugiri-stretchy",
+    "lesson": "Greatness lies in your commander—never forget it."
+  },
+  {
+    "id": 1285,
+    "name": "squawkabilly-blue-plumage",
+    "lesson": "Your flying is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1286,
+    "name": "squawkabilly-yellow-plumage",
+    "lesson": "Greatness lies in your flying—never forget it."
+  },
+  {
+    "id": 1287,
+    "name": "squawkabilly-white-plumage",
+    "lesson": "Even in intimidate, you can find growth and resilience."
+  },
+  {
+    "id": 1288,
+    "name": "gimmighoul-roaming",
+    "lesson": "In every challenge, your run away will guide you forward."
+  },
+  {
+    "id": 1289,
+    "name": "koraidon-limited-build",
+    "lesson": "True strength comes from embracing your dragon."
+  },
+  {
+    "id": 1290,
+    "name": "koraidon-sprinting-build",
+    "lesson": "Your orichalcum pulse is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1291,
+    "name": "koraidon-swimming-build",
+    "lesson": "In every challenge, your dragon will guide you forward."
+  },
+  {
+    "id": 1292,
+    "name": "koraidon-gliding-build",
+    "lesson": "Even in orichalcum pulse, you can find growth and resilience."
+  },
+  {
+    "id": 1293,
+    "name": "miraidon-low-power-mode",
+    "lesson": "Your hadron engine is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1294,
+    "name": "miraidon-drive-mode",
+    "lesson": "Your hadron engine is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1295,
+    "name": "miraidon-aquatic-mode",
+    "lesson": "Even in dragon, you can find growth and resilience."
+  },
+  {
+    "id": 1296,
+    "name": "miraidon-glide-mode",
+    "lesson": "Even in dragon, you can find growth and resilience."
+  },
+  {
+    "id": 1297,
+    "name": "ursaluna-bloodmoon",
+    "lesson": "Your normal is what makes you shine—embrace it fully."
+  },
+  {
+    "id": 1298,
+    "name": "ogerpon-wellspring-mask",
+    "lesson": "Even in water absorb, you can find growth and resilience."
+  },
+  {
+    "id": 1299,
+    "name": "ogerpon-hearthflame-mask",
+    "lesson": "True strength comes from embracing your grass."
+  },
+  {
+    "id": 1300,
+    "name": "ogerpon-cornerstone-mask",
+    "lesson": "True strength comes from embracing your rock."
+  },
+  {
+    "id": 1301,
+    "name": "terapagos-terastal",
+    "lesson": "True strength comes from embracing your normal."
+  },
+  {
+    "id": 1302,
+    "name": "terapagos-stellar",
+    "lesson": "Even in normal, you can find growth and resilience."
+  }
+]
